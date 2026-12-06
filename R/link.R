@@ -2,9 +2,9 @@
 #'
 #' @param d a data frame with a column of OWC codes.
 #' @param owc the name of that column.
-#' @return \code{d}, with its OWC codes in upper case and the crosswalk
-#'   columns it does not already have. Columns \code{d} already has are kept
-#'   as they are. Codes not in the crosswalk get a warning and missing values.
+#' @return \code{d} with the crosswalk columns added and its OWC codes in
+#'   upper case. Columns that are already in \code{d} are not replaced. Codes
+#'   that are not in the crosswalk get missing values and a warning.
 #' @examples
 #' link_owc(data.frame(owc = c("FX10", "OR20"), trait = c(1, 0)))
 #' @export

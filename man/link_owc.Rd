@@ -12,9 +12,9 @@ link_owc(d, owc = "owc")
 \item{owc}{the name of that column.}
 }
 \value{
-\code{d}, with its OWC codes in upper case and the crosswalk
-  columns it does not already have. Columns \code{d} already has are kept
-  as they are. Codes not in the crosswalk get a warning and missing values.
+\code{d} with the crosswalk columns added and its OWC codes in
+  upper case. Columns that are already in \code{d} are not replaced. Codes
+  that are not in the crosswalk get missing values and a warning.
 }
 \description{
 Add the crosswalk to eHRAF records

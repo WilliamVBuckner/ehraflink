@@ -8,44 +8,50 @@ build_tree(tree, glottocode)
 }
 \arguments{
 \item{tree}{a rooted \code{phylo} or \code{multiPhylo} object with branch
-lengths, whose tip labels contain glottocodes, such as \code{"kiku1240"}
-or \code{"kiku1240_Kikuyu"}. The trees of a \code{multiPhylo} must share
-their tips. \code{ape} counts a tree whose root is a polytomy as
-unrooted unless it has a root edge.}
+lengths and glottocodes in the tip labels, like \code{"kiku1240"} or
+\code{"kiku1240_Kikuyu"}. The trees in a \code{multiPhylo} need to have
+the same tips. Note that \code{ape} treats a tree with a polytomy at the
+root as unrooted unless it has a root edge.}
 
-\item{glottocode}{the sample's glottocodes. Missing values are dropped.}
+\item{glottocode}{the glottocodes of the sample. Missing values are
+dropped.}
 }
 \value{
-a list: \code{tree}, the tree or trees, with glottocodes as tip
-  labels, and \code{map}, with a row for each glottocode: its tip
-  (\code{taxon}), how it was placed (\code{how}) and the relatives used
-  (\code{ref}). \code{how} is \code{tip}, \code{language} (a dialect on the
-  tip of its language), \code{sister}, \code{mrca} or \code{root}.
+A list with \code{tree}, the pruned tree or trees with glottocodes
+  as tip labels, and \code{map}, which has a row for each glottocode. This
+  gives its tip (\code{taxon}), how it was placed (\code{how}) and the
+  relatives that were used (\code{ref}). \code{how} is \code{tip},
+  \code{language} (a dialect on the tip of its language), \code{sister},
+  \code{mrca} or \code{root}.
 }
 \description{
-Prunes a tree to the languages of a sample. A dialect takes the tip of its
-language. A language missing from the tree is grafted by its Glottolog
-classification: as sister to its single closest relative in the tree,
-halfway along that relative's branch; at the most recent common ancestor
-of several equally close relatives; or at the root if it has none.
+Prunes a tree down to the languages in a sample. Dialects are put on the
+tip of their language. Languages that are not in the tree are grafted on
+based on their Glottolog classification.
 }
 \details{
-Every graft is placed on the tree as given, so the order of the sample
-does not matter, and languages grafted at the same point form a polytomy.
-Grafted languages are placed by their relatives in the tree, not by one
-another: two related languages that both go to the root share no history,
-and are named in a warning.
-Where the tree does not group the relatives together, their common
-ancestor is older than Glottolog implies. Grafted tips end at the present,
-even for ancient languages. A family-level glottocode that is not a tip of
-the tree is grafted in the same way, as a tip of its own beside its member
-languages, with a warning: choose one of its languages instead, or keep it
-as a proxy.
+A grafted language is placed by its closest relatives in the tree. If
+there is one closest relative it becomes the sister of that language,
+halfway along its branch. If there are several that are equally close it
+goes at their most recent common ancestor. If it has no relatives in the
+tree it goes at the root. Note that if the tree does not group those
+relatives together, their common ancestor will be older than Glottolog
+implies. Grafted tips end at the present, even for ancient languages like
+Latin.
 
-The pruned tree is rooted at the common ancestor of the sample, so a
-covariance matrix taken from it is relative to that root. To drop
-societies from an analysis without changing the other correlations, take
-them out of the matrix rather than building the tree again.
+All grafts are placed on the original tree, so the order of the sample
+does not matter. Languages grafted at the same point form a polytomy. Two
+related languages that both go to the root share no history in the tree,
+and there is a warning when this happens. There is also a warning for a
+family-level glottocode that is not in the tree. It is grafted as a tip of
+its own next to its member languages. You can pick one of its languages
+instead or keep it as a proxy.
+
+The pruned tree is rooted at the common ancestor of the sample, so the
+correlations from \code{ape::vcv} are relative to that root. If you
+rebuild the tree for a smaller sample the root can move, and the other
+correlations change with it. To drop societies from an analysis keep the
+same matrix, or take their rows and columns out of it.
 }
 \examples{
 tr <- ape::read.tree(text = "(((ital1282:1,stan1288:1):1,sinh1246:2):1,hebr1245:3);")

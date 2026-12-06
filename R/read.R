@@ -1,12 +1,12 @@
 #' Read a BEAST NEXUS tree
 #'
-#' Reads the first tree in a NEXUS file written by BEAST or TreeAnnotator,
-#' such as the summary tree of the global language tree, which
-#' \code{ape::read.nexus} cannot. Annotations and comments are dropped and
+#' Reads the first tree in a NEXUS file from BEAST or TreeAnnotator. This is
+#' for files like the summary tree of the global language tree, which
+#' \code{ape::read.nexus} cannot read. The annotations are dropped and the
 #' tips are labelled from the translate block.
 #'
-#' @param file a NEXUS file, which may be gzipped.
-#' @return a \code{phylo} object.
+#' @param file a NEXUS file. It can be gzipped.
+#' @return A \code{phylo} object.
 #' @examples
 #' f <- tempfile()
 #' writeLines(c("#NEXUS", "Begin trees;", "Translate", "1 ital1282_Italian,",

@@ -16,7 +16,7 @@ Glottolog 5.4 (Hammarström et al. 2026,
 glottolog
 }
 \description{
-Each Glottolog 5.4 languoid with its language (for dialects and languages)
-and its path of ancestors, separated by \code{/}.
+Every languoid in Glottolog 5.4 with its language (for dialects and
+languages) and the path of its ancestors, separated by \code{/}.
 }
 \keyword{datasets}

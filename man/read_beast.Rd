@@ -7,15 +7,15 @@
 read_beast(file)
 }
 \arguments{
-\item{file}{a NEXUS file, which may be gzipped.}
+\item{file}{a NEXUS file. It can be gzipped.}
 }
 \value{
-a \code{phylo} object.
+A \code{phylo} object.
 }
 \description{
-Reads the first tree in a NEXUS file written by BEAST or TreeAnnotator,
-such as the summary tree of the global language tree, which
-\code{ape::read.nexus} cannot. Annotations and comments are dropped and
+Reads the first tree in a NEXUS file from BEAST or TreeAnnotator. This is
+for files like the summary tree of the global language tree, which
+\code{ape::read.nexus} cannot read. The annotations are dropped and the
 tips are labelled from the translate block.
 }
 \examples{

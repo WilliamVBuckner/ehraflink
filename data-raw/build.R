@@ -54,7 +54,7 @@ e$glottocode[g] <- m$glottocode[i[g]]
 e$link[g & is.na(e$link)] <- "glottolog"
 e$link[is.na(e$link)] <- "none"
 
-# ea, sccs and binford records of the same society share a d-place xd_id;
+# ea, sccs and binford records of the same society share a d-place xd_id
 # ea_other is every other ea society that d-place or hraf attaches to the owc
 f <- function(z) if (length(z)) paste(sort(unique(z), method = "radix"), collapse = ";") else NA
 sib <- function(r) {
