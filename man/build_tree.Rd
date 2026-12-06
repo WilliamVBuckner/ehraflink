@@ -40,6 +40,11 @@ even for ancient languages. A family-level glottocode that is not a tip of
 the tree is grafted in the same way, as a tip of its own beside its member
 languages, with a warning: choose one of its languages instead, or keep it
 as a proxy.
+
+The pruned tree is rooted at the common ancestor of the sample, so a
+covariance matrix taken from it is relative to that root. To drop
+societies from an analysis without changing the other correlations, take
+them out of the matrix rather than building the tree again.
 }
 \examples{
 tr <- ape::read.tree(text = "(((ital1282:1,stan1288:1):1,sinh1246:2):1,hebr1245:3);")

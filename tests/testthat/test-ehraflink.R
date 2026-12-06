@@ -9,6 +9,8 @@ test_that("crosswalk is consistent", {
   expect_equal(c(sum(crosswalk$psf), sum(crosswalk$srs)), c(60, 28))
   expect_equal(is.na(crosswalk$lat), is.na(crosswalk$lon))
   expect_equal(sum(crosswalk$type == "society" & is.na(crosswalk$glottocode)), 2)
+  expect_equal(unlist(crosswalk[crosswalk$owc == "NG06", c("focal_year", "ea_focal_year")], use.names = FALSE), c(1930, 1870))
+  expect_true(all(is.na(crosswalk$ea_focal_year[is.na(crosswalk$ea_id)])))
 })
 
 test_that("link_owc adds the crosswalk in order", {
@@ -87,6 +89,8 @@ test_that("build_tree checks its input", {
   expect_error(build_tree(tr, c(NA, "")), "no glottocodes")
   expect_error(build_tree(ape::unroot(tr), "ital1282"), "rooted")
   expect_error(build_tree(ape::read.tree(text = "((ital1282,stan1288),hebr1245);"), "ital1282"), "branch lengths")
+  expect_error(build_tree(ape::read.tree(text = "((ital1282:1,stan1288:1):-0.5,hebr1245:0.5);"), "ital1282"), "negative")
+  expect_error(build_tree(ape::read.tree(text = "((ital1282:1,stan1288:NaN):1,hebr1245:2);"), "ital1282"), "negative or missing")
   expect_error(build_tree(ape::read.tree(text = "((Italian:1,stan1288:1):1,hebr1245:2);"), "ital1282"), "without a glottocode")
   expect_error(build_tree(ape::read.tree(text = "((ital1282_a:1,ital1282_b:1):1,hebr1245:2);"), "ital1282"), "duplicated")
   expect_error(build_tree(list(tr), "ital1282"), "phylo")

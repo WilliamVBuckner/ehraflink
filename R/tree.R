@@ -18,6 +18,11 @@
 #' languages, with a warning: choose one of its languages instead, or keep it
 #' as a proxy.
 #'
+#' The pruned tree is rooted at the common ancestor of the sample, so a
+#' covariance matrix taken from it is relative to that root. To drop
+#' societies from an analysis without changing the other correlations, take
+#' them out of the matrix rather than building the tree again.
+#'
 #' @param tree a rooted \code{phylo} or \code{multiPhylo} object with branch
 #'   lengths, whose tip labels contain glottocodes, such as \code{"kiku1240"}
 #'   or \code{"kiku1240_Kikuyu"}. The trees of a \code{multiPhylo} must share
@@ -50,6 +55,7 @@ build_tree <- function(tree, glottocode) {
 
 tips <- function(tr) {
   if (!ape::is.rooted(tr) || is.null(tr$edge.length)) stop("the tree must be rooted and have branch lengths")
+  if (!all(is.finite(tr$edge.length)) || any(tr$edge.length < 0)) stop("the tree has negative or missing branch lengths")
   m <- regexpr("[a-z0-9]{4}[0-9]{4}", tr$tip.label)
   if (any(m < 0)) stop("tip labels without a glottocode")
   tr$tip.label <- regmatches(tr$tip.label, m)

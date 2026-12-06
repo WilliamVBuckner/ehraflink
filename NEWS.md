@@ -1,3 +1,9 @@
+# ehraflink 0.2.3
+
+* The README example keeps every row of the data. It used to keep only the first row for each society.
+* `crosswalk` gains `ea_focal_year`, the focal year of the EA record, which often differs from the SCCS one in `focal_year`.
+* `build_tree()` stops on a tree with negative or missing branch lengths.
+
 # ehraflink 0.2.2
 
 * The package is now licensed CC BY-NC 4.0, the terms of the D-PLACE data in `crosswalk`. The R code alone may still be used under the MIT licence.

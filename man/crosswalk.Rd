@@ -5,7 +5,7 @@
 \alias{crosswalk}
 \title{eHRAF World Cultures crosswalk}
 \format{
-A data frame with 465 rows and 23 columns:
+A data frame with 465 rows and 24 columns:
 \describe{
   \item{owc}{OWC code.}
   \item{culture, region, subregion, subsistence}{as eHRAF gives them.}
@@ -26,7 +26,9 @@ A data frame with 465 rows and 23 columns:
   \item{glottocode, glottolog_name}{D-PLACE's glottocode for the society,
     or one given by hand, and its Glottolog name.}
   \item{lat, lon}{coordinates.}
-  \item{focal_year}{D-PLACE's focal year for the society.}
+  \item{focal_year, ea_focal_year}{D-PLACE's focal year for the record in
+    \code{dplace_id} and for the one in \code{ea_id}. For most SCCS
+    societies the two differ.}
   \item{note}{the reason or source for any decision that needed one. For
     societies, a link made by hand with no note is one where eHRAF's name
     and the D-PLACE or Glottolog name agree, apart from spelling. Diaspora

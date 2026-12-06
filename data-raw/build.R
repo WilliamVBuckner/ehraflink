@@ -84,14 +84,16 @@ e$lat[y] <- gl$Latitude[y]; e$lon[y] <- gl$Longitude[y]
 z <- !is.na(m$lat[i])
 e$lat[z] <- m$lat[i[z]]; e$lon[z] <- m$lon[i[z]]
 e$focal_year <- d$main_focal_year
+e$ea_focal_year <- s$main_focal_year[match(e$ea_id, s$ID)]
 e$psf <- grepl("PSF", e$samples); e$srs <- grepl("SRS", e$samples)
 
 sc <- unlist(strsplit(na.omit(e$sccs_id), ";"))
 ea <- unlist(strsplit(na.omit(c(e$ea_id, e$ea_other)), ";"))
-stopifnot(all(na.omit(e$glottocode) %in% l$Glottocode), !anyDuplicated(sc), !anyDuplicated(ea), !anyDuplicated(na.omit(e$dplace_id)))
+stopifnot(all(na.omit(e$glottocode) %in% l$Glottocode), !anyDuplicated(sc), !anyDuplicated(ea), !anyDuplicated(na.omit(e$dplace_id)),
+  !grepl(";", na.omit(e$ea_id)))
 cols <- c("owc", "culture", "region", "subregion", "subsistence", "docs", "paragraphs", "psf", "srs", "type", "link",
   "dplace_id", "dplace_name", "ea_id", "ea_other", "sccs_id", "binford_id", "glottocode", "glottolog_name",
-  "lat", "lon", "focal_year", "note")
+  "lat", "lon", "focal_year", "ea_focal_year", "note")
 crosswalk <- e[order(e$region, e$subregion, e$culture, method = "radix"), cols]
 rownames(crosswalk) <- NULL
 write.csv(crosswalk, "ehraf_crosswalk.csv", row.names = FALSE, na = "", fileEncoding = "UTF-8")

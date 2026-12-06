@@ -10,24 +10,24 @@ remotes::install_github("WilliamVBuckner/ehraflink")
 library(ehraflink)
 
 d <- link_owc(read.csv("ehraf_export.csv"))          # any data with an owc column
-s <- d[d$type %in% "society" & !is.na(d$glottocode) & !duplicated(d$owc), ]
+d <- d[d$type %in% "society" & !is.na(d$glottocode), ]
 
 u <- "https://github.com/rbouckaert/global-language-tree-pipeline/releases/download/v2.0.0/global-language-summary-tree-relabelled_cartoonised.tree.gz"
 download.file(u, basename(u), mode = "wb")
 tr <- read_beast(basename(u))
 
-b <- build_tree(tr, s$glottocode)
-s$taxon <- b$map$taxon[match(s$glottocode, b$map$glottocode)]
+b <- build_tree(tr, d$glottocode)
+d$taxon <- b$map$taxon[match(d$glottocode, b$map$glottocode)]
 A <- ape::vcv(b$tree, corr = TRUE)
 ```
 
-`s` then has one row per society, with coordinates and a `taxon` that matches the rows of `A`, so it can go straight into a brms model with `(1 | gr(taxon, cov = A))`.
+Every row of `d` then has coordinates and a `taxon` that matches the rows of `A`, so it can go into a brms model with `(1 | gr(taxon, cov = A))`. This keeps every row of the data. If there is a row for each paragraph you probably want to aggregate to one row per society first.
 
 The crosswalk has all 465 collections that were in eHRAF World Cultures in December 2026. Of the 387 single societies, 385 have a glottocode and coordinates. For 292 of these D-PLACE already has the HRAF code. Another 42 I had to match by hand, mostly because D-PLACE has the society but not the code. The other 51 are not matched to D-PLACE and just have a glottocode from Glottolog. When the names are different (the Canelos Quichua of Ecuador are listed as Northern Pastaza Quichua in Glottolog) the `note` column says why. All 186 SCCS societies are in it.
 
-Note that eHRAF collections are often broader than the society they are linked to (the Ojibwa collection is linked to the Northern Saulteaux of Canada, for example), so check `dplace_name` and `focal_year` against the documents you coded.
+Note that eHRAF collections are often broader than the society they are linked to (the Ojibwa collection is linked to the Northern Saulteaux of Canada, for example), so check `dplace_name` and `focal_year` against the documents you coded. If you are using EA codes the date to check is `ea_focal_year`, as the EA and SCCS dates for the same society are often different.
 
-For the tree I use the global language tree from Bouckaert et al. (2026). It isn't included in the package so the code above downloads it, but `build_tree()` works with any rooted tree that has branch lengths and glottocodes in the tip labels. Some languages are not in the tree, many of them extinct ones like Latin and Natchez. These get grafted on based on their Glottolog classification (Latin goes at the base of the Romance languages, Natchez has no relatives in the tree so it goes at the root). This happens for 37 of the 378 glottocodes for the single societies. `b$map` shows how each one was placed, and I would run the model again without the grafted ones to make sure they aren't driving the results.
+For the tree I use the global language tree from Bouckaert et al. (2026). It isn't included in the package so the code above downloads it, but `build_tree()` works with any rooted tree that has branch lengths and glottocodes in the tip labels. Some languages are not in the tree, many of them extinct ones like Latin and Natchez. These get grafted on based on their Glottolog classification (Latin goes at the base of the Romance languages, Natchez has no relatives in the tree so it goes at the root). This happens for 37 of the 378 glottocodes for the single societies. `b$map` shows how each one was placed. I would also run the model without the grafted languages to see if they change anything. To do this drop those rows but keep the same `A`. If you rebuild the tree for a smaller sample the root can move, and the correlations between the remaining languages change with it.
 
 There is more detail in the help pages (`?crosswalk` and `?build_tree`). The script that builds the crosswalk is `data-raw/build.R`.
 
