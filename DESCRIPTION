@@ -1,6 +1,6 @@
 Package: ehraflink
 Title: Link 'eHRAF World Cultures' to 'Glottolog', 'D-PLACE' and Language Trees
-Version: 0.2.3
+Version: 0.2.4
 Authors@R: person("Will", "Buckner", email = "ucsawbu@ucl.ac.uk", role = c("aut", "cre", "cph"),
     comment = c(ORCID = "0000-0001-9786-2384"))
 Description: Links each 'eHRAF World Cultures' collection to a glottocode,

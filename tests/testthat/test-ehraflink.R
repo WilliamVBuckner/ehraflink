@@ -88,6 +88,10 @@ test_that("build_tree checks its input", {
   expect_error(build_tree(tr, "xxxx0000"), "not in Glottolog")
   expect_error(build_tree(tr, c(NA, "")), "no glottocodes")
   expect_error(build_tree(ape::unroot(tr), "ital1282"), "rooted")
+  star <- ape::read.tree(text = "(ital1282:1,stan1288:1,hebr1245:1);")
+  expect_error(build_tree(star, "ital1282"), "root.edge")
+  star$root.edge <- 0
+  expect_equal(ape::Ntip(build_tree(star, c("ital1282", "hebr1245"))$tree), 2)
   expect_error(build_tree(ape::read.tree(text = "((ital1282,stan1288),hebr1245);"), "ital1282"), "branch lengths")
   expect_error(build_tree(ape::read.tree(text = "((ital1282:1,stan1288:1):-0.5,hebr1245:0.5);"), "ital1282"), "negative")
   expect_error(build_tree(ape::read.tree(text = "((ital1282:1,stan1288:NaN):1,hebr1245:2);"), "ital1282"), "negative or missing")

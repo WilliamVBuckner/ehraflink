@@ -1,3 +1,7 @@
+# ehraflink 0.2.4
+
+* The error for an unrooted tree says how to mark a tree with a polytomy at its root as rooted.
+
 # ehraflink 0.2.3
 
 * The README example keeps every row of the data. It used to keep only the first row for each society.

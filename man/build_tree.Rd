@@ -10,7 +10,8 @@ build_tree(tree, glottocode)
 \item{tree}{a rooted \code{phylo} or \code{multiPhylo} object with branch
 lengths, whose tip labels contain glottocodes, such as \code{"kiku1240"}
 or \code{"kiku1240_Kikuyu"}. The trees of a \code{multiPhylo} must share
-their tips.}
+their tips. \code{ape} counts a tree whose root is a polytomy as
+unrooted unless it has a root edge.}
 
 \item{glottocode}{the sample's glottocodes. Missing values are dropped.}
 }

@@ -26,7 +26,8 @@
 #' @param tree a rooted \code{phylo} or \code{multiPhylo} object with branch
 #'   lengths, whose tip labels contain glottocodes, such as \code{"kiku1240"}
 #'   or \code{"kiku1240_Kikuyu"}. The trees of a \code{multiPhylo} must share
-#'   their tips.
+#'   their tips. \code{ape} counts a tree whose root is a polytomy as
+#'   unrooted unless it has a root edge.
 #' @param glottocode the sample's glottocodes. Missing values are dropped.
 #' @return a list: \code{tree}, the tree or trees, with glottocodes as tip
 #'   labels, and \code{map}, with a row for each glottocode: its tip
@@ -54,7 +55,7 @@ build_tree <- function(tree, glottocode) {
 }
 
 tips <- function(tr) {
-  if (!ape::is.rooted(tr) || is.null(tr$edge.length)) stop("the tree must be rooted and have branch lengths")
+  if (!ape::is.rooted(tr) || is.null(tr$edge.length)) stop("the tree must be rooted and have branch lengths (if its root is a polytomy, set its root.edge to 0)")
   if (!all(is.finite(tr$edge.length)) || any(tr$edge.length < 0)) stop("the tree has negative or missing branch lengths")
   m <- regexpr("[a-z0-9]{4}[0-9]{4}", tr$tip.label)
   if (any(m < 0)) stop("tip labels without a glottocode")
