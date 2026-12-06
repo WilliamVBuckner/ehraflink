@@ -1,0 +1,35 @@
+ehraflink is distributed under the Creative Commons
+Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0,
+https://creativecommons.org/licenses/by-nc/4.0/), because its crosswalk data
+set is derived from D-PLACE v3.3.0 (Kirby et al. 2016,
+https://doi.org/10.1371/journal.pone.0158391), which carries those terms.
+D-PLACE's society identifiers, names, glottocodes, coordinates and focal years
+were matched to eHRAF collections by OWC code and by hand.
+
+The glottolog data set is derived from Glottolog 5.4 (Hammarström et al. 2026,
+https://glottolog.org), which is licensed CC BY 4.0. OWC codes, culture names
+and document counts are from eHRAF World Cultures (Human Relations Area Files,
+Yale University).
+
+The R code alone (the files in R/ and tests/, and data-raw/build.R in the
+source repository) may also be used under the MIT licence:
+
+Copyright (c) 2026 Will Buckner
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

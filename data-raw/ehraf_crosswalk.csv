@@ -1,0 +1,466 @@
+"owc","culture","region","subregion","subsistence","docs","paragraphs","psf","srs","type","link","dplace_id","dplace_name","ea_id","ea_other","sccs_id","binford_id","glottocode","glottolog_name","lat","lon","focal_year","note"
+"FO07","Azande","Africa","Central Africa","Horticulturalists",47,7567,TRUE,FALSE,"society","dplace","SCCS28","Azande","Ai3",,"SCCS28",,"zand1248","Zande",5.08,28.25,1905,
+"FO58","Barundi","Africa","Central Africa","Horticulturalists",7,1956,FALSE,FALSE,"society","dplace","Ae8","Rundi","Ae8",,,,"rund1242","Rundi",-3,30,1910,
+"FO11","Bira","Africa","Central Africa","Not Assigned",1,11,FALSE,FALSE,"society","manual","Ae30","Bira","Ae30",,,,"bila1255","Bila",1,29,1920,"EA Ae30 Bira (forest) used; EA also has Ae34 Plains Bira; D-PLACE codes Bira to Bila (bila1255), as for Mbuti"
+"FO01","Democratic Republic of the Congo, Rwanda, and Burundi","Africa","Central Africa","Not Assigned",4,391,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"FI21","Masa","Africa","Central Africa","Agro-pastoralists",8,97,FALSE,FALSE,"society","dplace","SCCS27","Masa","Ai9",,"SCCS27",,"masa1322","Masana",10.5,15.5,1910,
+"FO04","Mbuti","Africa","Central Africa","Hunter-gatherers",7,3112,TRUE,FALSE,"society","dplace","SCCS13","Mbuti","Aa5",,"SCCS13","B65","bila1255","Bila",1.5,28.33,1950,
+"FO31","Momvu","Africa","Central Africa","Not Assigned",1,3,FALSE,FALSE,"society","manual","Ai5","Mamvu","Ai5",,,,"mamv1243","Mamvu",3,29,1920,"the EA calls Ai5 Mamvu; Ethnologue gives Momvu as another name for Mamvu"
+"FO32","Mongo","Africa","Central Africa","Horticulturalists",6,2388,FALSE,FALSE,"society","dplace","SCCS14","Nkundo","Ae4",,"SCCS14",,"nkun1238","Nkundo",-0.75,19.17,1930,
+"FO57","Rwandans","Africa","Central Africa","Agro-pastoralists",16,4493,FALSE,FALSE,"society","dplace","Ae10","Banyaruanda","Ae10",,,,"kiny1244","Kinyarwanda",-2,30,1910,
+"FO46","Suku","Africa","Central Africa","Horticulturalists",10,652,FALSE,FALSE,"society","dplace","SCCS6","Suku","Ac17",,"SCCS6",,"suku1259","Suku",-6,18,1920,
+"MS22","Teda","Africa","Central Africa","Agro-pastoralists",6,2193,FALSE,FALSE,"society","dplace","SCCS40","Teda","Cc2",,"SCCS40",,"teda1241","Tedaga",20.5,17.5,1950,
+"MN04","Afar","Africa","Eastern Africa","Not Assigned",2,11,FALSE,FALSE,"society","manual","Ca6","Afar","Ca6",,,,"afar1241","Afar",12,42,1880,
+"MP05","Amhara","Africa","Eastern Africa","Intensive Agriculturalists",16,5246,TRUE,FALSE,"society","dplace","SCCS37","Amhara","Ca7",,"SCCS37",,"amha1245","Amharic",12.5,37.75,1953,
+"FK13","Bagisu","Africa","Eastern Africa","Horticulturalists",4,1301,FALSE,TRUE,"society","dplace","Ad9","Gisu","Ad9",,,,"masa1299","Masaaba",1,34,1900,
+"FK11","Banyoro","Africa","Eastern Africa","Horticulturalists",17,3034,FALSE,TRUE,"society","dplace","Ad2","Nyoro","Ad2",,,,"nyor1246","Nyoro",2,32,1950,
+"FN31","Bena","Africa","Eastern Africa","Horticulturalists",7,1124,FALSE,TRUE,"society","dplace","Ad11","Bena","Ad11",,,,"bena1262","Bena (Tanzania)",-9,36,1930,
+"MQ19","Berti","Africa","Eastern Africa","Horticulturalists",6,1353,FALSE,FALSE,"society","glottolog",,,,,,,"bert1249","Berti",14.67,25.83,,"Berti language extinct; Darfur Berti now mostly speak Arabic"
+"MN06","Bilen","Africa","Eastern Africa","Pastoralists",4,399,FALSE,FALSE,"society","dplace","SCCS38","Blin","Ca37",,"SCCS38",,"bili1260","Bilin",15.75,38.75,1855,
+"FN04","Chagga","Africa","Eastern Africa","Intensive Agriculturalists",9,6898,FALSE,FALSE,"society","dplace","Ad3","Chagga","Ad3",,,,"moch1256","Mochi",-3,37,1910,
+"FJ12","Dinka","Africa","Eastern Africa","Not Assigned",2,14,FALSE,FALSE,"society","manual","Aj11","Dinka","Aj11",,,,"sout2832","Southwestern Dinka",9,29,1900,"Dinka is several languages; EA Aj11 is Southwestern Dinka"
+"FL06","Foragers of Kenya and northern Tanzania","Africa","Eastern Africa","Not Assigned",3,39,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"several forager groups"
+"MQ08","Fur","Africa","Eastern Africa","Intensive Agriculturalists",8,1339,FALSE,FALSE,"society","dplace","SCCS29","Fur","Cb17",,"SCCS29",,"furr1244","Fur",13.5,25.5,1880,
+"FL07","Galla","Africa","Eastern Africa","Not Assigned",1,1,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"Oromo groups; EA has Ca12 Gibe and Ca13 Macha"
+"FK07","Ganda","Africa","Eastern Africa","Intensive Agriculturalists",30,9305,TRUE,TRUE,"society","dplace","SCCS12","Ganda","Ad7",,"SCCS12",,"gand1255","Ganda",0.33,32.5,1875,
+"FL10","Gikuyu","Africa","Eastern Africa","Intensive Agriculturalists",24,5155,FALSE,FALSE,"society","dplace","SCCS11","Kikuyu","Ad4",,"SCCS11",,"kiku1240","Kikuyu",-0.67,37.17,1920,
+"FL08","Gusii","Africa","Eastern Africa","Horticulturalists",33,4605,FALSE,TRUE,"society","dplace","Ad12","Gusii","Ad12",,,,"gusi1247","Gusii",-1,35,1940,
+"FN11","Hadza","Africa","Eastern Africa","Hunter-gatherers",19,2385,FALSE,FALSE,"society","dplace","SCCS9","Hadza","Aa9",,"SCCS9","B69","hadz1240","Hadza",-3.75,35.18,1930,
+"MP14","Kaffa","Africa","Eastern Africa","Intensive Agriculturalists",7,1192,FALSE,FALSE,"society","dplace","SCCS33","Kafa","Ca30",,"SCCS33",,"kafa1242","Kafa",7.27,36.5,1905,
+"FL13","Kalenjin","Africa","Eastern Africa","Not Assigned",2,24,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"Kalenjin groups; EA has Aj7 Nandi and Aj9 Kipsigis"
+"FL01","Kenya","Africa","Eastern Africa","Not Assigned",2,46,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"MP17","Konso","Africa","Eastern Africa","Intensive Agriculturalists",10,1760,FALSE,FALSE,"society","dplace","SCCS35","Konso","Ca1",,"SCCS35",,"kons1243","Konso",5.25,37.5,1935,
+"FN32","Luguru","Africa","Eastern Africa","Horticulturalists",14,1884,FALSE,FALSE,"society","dplace","SCCS10","Luguru","Ad14",,"SCCS10",,"lugu1238","Luguru",-6.83,37.67,1925,
+"FL11","Luo","Africa","Eastern Africa","Intensive Agriculturalists",24,3838,FALSE,FALSE,"society","dplace","Aj6","Luo","Aj6",,,,"luok1236","Luo (Kenya and Tanzania)",-1,34,1940,
+"FL12","Maasai","Africa","Eastern Africa","Pastoralists",21,5404,TRUE,FALSE,"society","dplace","SCCS34","Maasi","Aj2",,"SCCS34",,"masa1300","Masai",-3.5,36.75,1900,
+"MP18","Macha","Africa","Eastern Africa","Not Assigned",1,1,FALSE,FALSE,"society","manual","Ca13","Macha","Ca13",,,,"west2721","West Central Oromo",9,37,1950,
+"MP19","Mao","Africa","Eastern Africa","Horticulturalists",5,332,FALSE,FALSE,"society","dplace","SCCS32","Mao","Ai47",,"SCCS32",,"hozo1236","Hozo",9.27,34.67,1939,
+"FJ21","Nuba","Africa","Eastern Africa","Intensive Agriculturalists",4,2502,FALSE,FALSE,"society","dplace","SCCS30","Otoro","Ai10",,"SCCS30",,"otor1240","Otoro",11.33,30.67,1930,
+"FJ22","Nuer","Africa","Eastern Africa","Agro-pastoralists",42,6567,FALSE,TRUE,"society","dplace","Aj3","Nuer","Aj3",,,,"nuer1246","Nuer",8,32,1930,
+"FN17","Nyakyusa and Ngonde","Africa","Eastern Africa","Intensive Agriculturalists",10,3611,FALSE,FALSE,"society","dplace","SCCS8","Nyakyusa","Ad6","Ad16","SCCS8",,"nyak1261","Nyakyusa",-9.5,34,1934,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"FL20","Okiek","Africa","Eastern Africa","Hunter-gatherers",17,1596,FALSE,FALSE,"society","dplace","Aa2","Dorobo","Aa2",,,"B70","okie1245","Okiek",0,36,1920,
+"FJ23","Shilluk","Africa","Eastern Africa","Agro-pastoralists",23,1734,FALSE,FALSE,"society","dplace","SCCS31","Shilluk","Ai6",,"SCCS31",,"shil1265","Shilluk",9.75,31.5,1910,
+"MO04","Somali","Africa","Eastern Africa","Pastoralists",34,5330,TRUE,FALSE,"society","dplace","SCCS36","Somali (Dolbahanta)","Ca2","Ca10","SCCS36",,"nort3051","Northern Somali",9,47.25,1900,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"MO01","Somalia","Africa","Eastern Africa","Not Assigned",3,11,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"FN26","Tatoga","Africa","Eastern Africa","Not Assigned",2,10,FALSE,FALSE,"society","manual","Aj28","Tatoga","Aj28",,,,"dato1239","Barabayiiga-Gisamjanga",-5,35,1940,
+"FL17","Turkana","Africa","Eastern Africa","Pastoralists",35,6271,FALSE,FALSE,"society","dplace","Aj5","Turkana","Aj5",,,,"turk1308","Turkana",4,35,1920,
+"FK01","Uganda","Africa","Eastern Africa","Not Assigned",1,370,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"MX03","Berbers of Morocco","Africa","Northern Africa","Agro-pastoralists",12,2763,FALSE,FALSE,"society","dplace","SCCS42","Riffians","Cd3",,"SCCS42",,"tari1263","Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber",34.92,-3.25,1926,
+"MR13","Fellahin","Africa","Northern Africa","Intensive Agriculturalists",9,2822,FALSE,FALSE,"society","dplace","SCCS43","Egyptians","Cd2",,"SCCS43",,"egyp1253","Egyptian Arabic",24.75,33,1950,
+"MT09","Libyan Bedouin","Africa","Northern Africa","Pastoralists",15,5513,TRUE,FALSE,"society","manual","Cd20","Sanusi","Cd20","Cd18",,,"liby1240","Libyan Arabic",31,22,1940,"EA Cd20 Sanusi (Cyrenaican Bedouin, Libya, Libyan Arabic) used; HRAF EA table also lists Cd18 Saadi, which D-PLACE places in Egypt with Saidi Arabic"
+"MR08","Nubians","Africa","Northern Africa","Horticulturalists",18,3107,FALSE,FALSE,"society","dplace","SCCS39","Barabra","Cd1",,"SCCS39",,"kenu1236","Kenuzi-Dongola",23,32.5,1900,
+"MW11","Shluh","Africa","Northern Africa","Intensive Agriculturalists",7,3378,TRUE,FALSE,"society","dplace","Cd5","Shluh","Cd5",,,,"susi1238","Sus-Agadir",30,-9,1920,
+"MS25","Tuareg","Africa","Northern Africa","Agro-pastoralists",10,2637,FALSE,FALSE,"society","dplace","SCCS41","Tuareg Ahaggar","Cc9",,"SCCS41",,"hogg1238","Hoggar",23,6.5,1900,
+"FQ05","Bemba","Africa","Southern Africa","Horticulturalists",11,3397,TRUE,FALSE,"society","dplace","SCCS7","Bemba","Ac3",,"SCCS7",,"town1238","Town Bemba",-10.5,30.5,1897,
+"FY11","Betsileo","Africa","Southern Africa","Intensive Agriculturalists",1,41,FALSE,FALSE,"society","manual","Eh10","Betsileo","Eh10",,,,"bets1235","Betsileo",-22,47,,
+"FQ06","Ila","Africa","Southern Africa","Horticulturalists",13,2708,FALSE,FALSE,"society","dplace","Ac1","Ila","Ac1",,,,"ilaa1246","Ila",-16,27,1920,
+"FX13","Khoi","Africa","Southern Africa","Other Subsistence Combinations",12,2120,FALSE,FALSE,"society","dplace","SCCS1","Nama","Aa3",,"SCCS1",,"nama1265","Nama",-27.5,17,1860,
+"FR07","Lakeshore Tonga","Africa","Southern Africa","Other Subsistence Combinations",7,1099,FALSE,TRUE,"society","dplace","Ac13","Tonga","Ac13",,,,"tong1321","Tonga (Nyasa)",-12,34,1950,
+"FQ09","Lozi","Africa","Southern Africa","Other Subsistence Combinations",12,4464,TRUE,FALSE,"society","dplace","SCCS4","Lozi","Ab3",,"SCCS4",,"lozi1239","Lozi",-16,23.5,1900,
+"FX08","Ovambo","Africa","Southern Africa","Agro-pastoralists",15,4807,FALSE,FALSE,"society","manual","Ab19","Ambo","Ab19",,,,"ndon1254","Ndonga",-17,16,1910,"Ovambo is a cluster; EA Ab19 Ambo is coded to Ndonga"
+"FP13","Ovimbundu","Africa","Southern Africa","Horticulturalists",13,5739,FALSE,TRUE,"society","dplace","SCCS5","Mbundu","Ab5",,"SCCS5",,"umbu1257","Umbundu",-12.25,16.5,1890,
+"FX10","San","Africa","Southern Africa","Hunter-gatherers",81,17240,FALSE,FALSE,"society","dplace","SCCS2","!Kung","Aa1",,"SCCS2","B72","juho1239","South-Eastern Ju",-19.83,20.58,1950,
+"FS05","Shona","Africa","Southern Africa","Agro-pastoralists",45,12308,FALSE,FALSE,"society","dplace","Ab18","Shona","Ab18",,,,"shon1251","Shona",-19,31,1920,
+"FY08","Tanala","Africa","Southern Africa","Intensive Agriculturalists",2,959,FALSE,FALSE,"society","dplace","SCCS81","Tanala","Eh3",,"SCCS81",,"tana1285","Tañala",-22,48,1925,
+"FQ12","Tonga","Africa","Southern Africa","Horticulturalists",14,4578,FALSE,FALSE,"society","dplace","Ac30","Plateau Tonga","Ac30",,,,"tong1318","Tonga (Zambia)",-18,28,1940,
+"FT06","Tsonga","Africa","Southern Africa","Agro-pastoralists",10,3109,FALSE,FALSE,"society","dplace","SCCS3","Tsonga","Ab4",,"SCCS3",,"tson1249","Tsonga",-25.83,32.33,1895,
+"FX20","Zulu","Africa","Southern Africa","Agro-pastoralists",48,14403,FALSE,FALSE,"society","dplace","Ab12","Zulu","Ab12",,,,"zulu1248","Zulu",-29,31,1830,
+"FE12","Akan","Africa","Western Africa","Horticulturalists",54,17930,TRUE,FALSE,"society","dplace","SCCS19","Ashanti","Af3","Af12;Af42","SCCS19",,"asan1239","Asante",7,-1.5,1895,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"FA08","Bambara","Africa","Western Africa","Agro-pastoralists",11,4665,FALSE,FALSE,"society","dplace","SCCS22","Bambara","Ag1",,"SCCS22",,"bamb1269","Bambara",12.5,-7,1902,
+"FH26","Banen","Africa","Western Africa","Intensive Agriculturalists",5,258,FALSE,FALSE,"society","dplace","SCCS15","Banen","Ae51",,"SCCS15",,"tune1261","Tunen",4.67,10.8,1935,
+"FA16","Dogon","Africa","Western Africa","Intensive Agriculturalists",33,13879,TRUE,FALSE,"society","dplace","Ag3","Dogon","Ag3",,,,"bank1259","Bankan Tey Dogon",15,-3,1930,
+"FA18","Fon","Africa","Western Africa","Horticulturalists",14,2768,FALSE,FALSE,"society","dplace","SCCS18","Fon","Af1",,"SCCS18",,"fonn1241","Fon",7.2,1.91,1890,
+"MS11","Fulani","Africa","Western Africa","Pastoralists",15,2206,FALSE,FALSE,"society","dplace","SCCS25","Wodaabe Fulani","Cb24",,"SCCS25",,"boro1274","Bororo of Kano and Zaria",15,7.5,1951,
+"FF23","Gbari","Africa","Western Africa","Not Assigned",1,17,FALSE,FALSE,"society","manual","Af28","Gbagyi","Af28",,,,"gbar1246","Gbari",10,10,1910,"the EA calls Af28 Gbari; D-PLACE renames it Gbagyi"
+"MS12","Hausa","Africa","Western Africa","Other Subsistence Combinations",22,9748,TRUE,FALSE,"society","dplace","SCCS26","Zazzagawa Hausa","Cb26","Cb1;Cb9","SCCS26",,"haus1257","Hausa",10.5,7.5,1900,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"FF26","Igbo","Africa","Western Africa","Horticulturalists",39,21104,FALSE,TRUE,"society","dplace","SCCS17","Igbo","Af10","Af23","SCCS17",,"nucl1417","Igbo",5.5,7.33,1935,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"FF34","Kadara","Africa","Western Africa","Not Assigned",1,14,FALSE,FALSE,"society","manual","Ah19","Adara","Ah19",,,,"kada1284","Kadara",10,8,1930,"the EA calls Ah19 Kadara; D-PLACE renames it Adara"
+"MS14","Kanuri","Africa","Western Africa","Intensive Agriculturalists",12,3822,TRUE,FALSE,"society","dplace","Cb19","Kanuri","Cb19",,,,"cent2050","Central Kanuri",12,13,1870,
+"FF38","Katab","Africa","Western Africa","Other Subsistence Combinations",9,743,FALSE,FALSE,"society","dplace","Ah1","Katab","Ah1","Ah20",,,"kata1265","Katab",10,8,1930,"D-PLACE links several EA societies to this OWC; picked by name"
+"FD06","Kpelle","Africa","Western Africa","Horticulturalists",20,6795,FALSE,FALSE,"society","dplace","Af15","Kpelle","Af15",,,,"libe1247","Liberia Kpelle",7,-9,1920,
+"FC07","Mende","Africa","Western Africa","Horticulturalists",8,2168,FALSE,FALSE,"society","dplace","SCCS20","Mende","Af5",,"SCCS20",,"mend1266","Mende (Sierra Leone)",7.83,-12,1945,
+"FA28","Mossi","Africa","Western Africa","Intensive Agriculturalists",11,3346,FALSE,FALSE,"society","dplace","Ag2","Mossi (Yatenga)","Ag2","Ag47",,,"moss1236","Mossi",13,-2,1950,"D-PLACE links several EA societies to this OWC; picked by name"
+"FF52","Nupe","Africa","Western Africa","Horticulturalists",14,3153,FALSE,FALSE,"society","dplace","Af8","Nupe","Af8",,,,"nupe1254","Nupe-Nupe-Tako",9,6,1930,
+"MS20","Songhai","Africa","Western Africa","Intensive Agriculturalists",12,1252,FALSE,FALSE,"society","dplace","SCCS24","Songhai","Cb3",,"SCCS24",,"koyr1242","Koyraboro Senni Songhai",16.58,-1.67,1940,
+"FE11","Tallensi","Africa","Western Africa","Intensive Agriculturalists",12,3242,FALSE,FALSE,"society","dplace","SCCS23","Tallensi","Ag4",,"SCCS23",,"taln1239","Talni",10.66,-0.57,1934,
+"FF57","Tiv","Africa","Western Africa","Horticulturalists",27,9528,TRUE,FALSE,"society","dplace","SCCS16","Tiv","Ah3",,"SCCS16",,"tivv1240","Tiv",7.25,9,1920,
+"MS30","Wolof","Africa","Western Africa","Horticulturalists",45,6411,TRUE,FALSE,"society","dplace","SCCS21","Wolof","Cb2",,"SCCS21",,"nucl1347","Wolof",13.75,-15.33,1950,
+"FF62","Yoruba","Africa","Western Africa","Horticulturalists",32,4402,FALSE,FALSE,"society","dplace","Af6","Oyo Yoruba","Af6","Af32;Af33;Af34",,,"oyoo1238","Oyo",8,4,1950,"D-PLACE links several EA societies to this OWC; picked by name"
+"RI03","Abkhazians","Asia","Caucasus","Pastoralists",5,1502,FALSE,FALSE,"society","dplace","SCCS55","Abkhaz","Ci12",,"SCCS55",,"abkh1244","Abkhaz",43.13,40.77,1880,
+"RJ01","Armenia","Asia","Caucasus","Intensive Agriculturalists",6,2518,FALSE,FALSE,"society","dplace","SCCS56","Armenians","Ci10",,"SCCS56",,"nucl1235","Eastern Armenian",40,44.5,1843,
+"AU07","Ghorbat","Asia","Central Asia","Commercial Economy",1,22,FALSE,FALSE,"society","none",,,,,,,,,,,,"peripatetic; no language stated in eHRAF profile and no Glottolog match; left blank"
+"AU05","Hazara","Asia","Central Asia","Intensive Agriculturalists",1,41,FALSE,FALSE,"society","manual","Ea3","Hazara","Ea3",,,,"haza1239","Hazaragi",35,66,1930,"EA Ea3 matches the Carneiro Hazara record on name, location and language; not in HRAF EA table"
+"AH06","Inner Mongolia","Asia","Central Asia","Agro-pastoralists",16,6931,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"RN02","Karakalpak","Asia","Central Asia","Intensive Agriculturalists",1,29,FALSE,FALSE,"society","glottolog",,,,,,,"kara1467","Kara-Kalpak",39.98005,63.32233,,
+"RQ02","Kazakh","Asia","Central Asia","Pastoralists",15,3410,FALSE,FALSE,"society","dplace","SCCS65","Kazakh","Eb1",,"SCCS65",,"kaza1248","Kazakh",42.5,75.5,1885,
+"RP02","Kyrgyz","Asia","Central Asia","Pastoralists",1,47,FALSE,FALSE,"society","glottolog",,,,,,,"kirg1245","Kirghiz",42,74,,
+"AK05","Lepcha","Asia","Central Asia","Intensive Agriculturalists",15,4241,FALSE,FALSE,"society","dplace","SCCS68","Lepcha","Ee3",,"SCCS68",,"lepc1244","Lepcha",27.5,89,1937,
+"AH01","Mongolia","Asia","Central Asia","Pastoralists",22,9811,FALSE,FALSE,"society","dplace","SCCS66","Khalka","Eb3",,"SCCS66",,"halh1238","Halh Mongolian",47.17,96.08,1920,
+"RO03","Pamir Peoples","Asia","Central Asia","Agro-pastoralists",1,37,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"several Pamir peoples"
+"AU04","Pashtun","Asia","Central Asia","Intensive Agriculturalists",22,5050,FALSE,FALSE,"society","dplace","Ea2","Yusufzai","Ea2",,,,"yusu1238","Yusufzai",35,72,1950,
+"AK06","Sherpa","Asia","Central Asia","Agro-pastoralists",20,9081,FALSE,FALSE,"society","dplace","Ee6","Sherpa","Ee6",,,,"sher1255","Solu-Khumbu Sherpa",28,87,1950,
+"RO02","Tajiks","Asia","Central Asia","Not Assigned",1,36,FALSE,FALSE,"society","glottolog",,,,,,,"taji1245","Tajik",38.8213,68.5549,,
+"AJ01","Tibetans","Asia","Central Asia","Intensive Agriculturalists",24,8846,FALSE,FALSE,"society","dplace","Ee4","Central Tibetans","Ee4",,,,"dbus1238","Ü",30,91,1920,
+"RM02","Turkmens","Asia","Central Asia","Agro-pastoralists",1,36,FALSE,FALSE,"society","manual","Eb5","Turkmen","Eb5",,,,"turk1304","Turkmen",38,62,1910,
+"AI04","Uyghur","Asia","Central Asia","Other Subsistence Combinations",12,2292,FALSE,FALSE,"society","glottolog",,,,,,,"uigh1240","Uighur",43.88,87.38,,
+"RN05","Uzbeks","Asia","Central Asia","Not Assigned",1,45,FALSE,FALSE,"society","manual","Eb8","Uzbek","Eb8",,,,"nort2690","Northern Uzbek",43,60,1800,
+"AI01","Xinjiang Uygur Autonomous Region","Asia","Central Asia","Not Assigned",7,2638,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"AB06","Ainu","Asia","East Asia","Hunter-gatherers",10,3644,FALSE,FALSE,"society","dplace","SCCS118","Ainu","Ec7",,"SCCS118","B22","ainu1240","Hokkaido Ainu",42.83,143,1880,
+"AD08","Atayal","Asia","East Asia","Horticulturalists",10,463,FALSE,FALSE,"society","dplace","SCCS113","Atayal","Ia1",,"SCCS113",,"atay1247","Atayal",24.33,120.75,1930,
+"AF01","China","Asia","East Asia","Not Assigned",2,14,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"AE15","Han Chinese","Asia","East Asia","Intensive Agriculturalists",49,14413,FALSE,FALSE,"society","dplace","SCCS114","Chinese","Ed15b",,"SCCS114",,"wuch1236","Wu Chinese",31,120.08,1936,"HRAF EA table gives Ed15; D-PLACE splits it into Ed15a Miyakans and Ed15b Kiangsu"
+"AA01","Korea","Asia","East Asia","Intensive Agriculturalists",65,18023,TRUE,FALSE,"society","dplace","SCCS116","Koreans","Ed1",,"SCCS116",,"kore1280","Korean",37.6,126.42,1947,
+"AG04","Manchu","Asia","East Asia","Intensive Agriculturalists",31,6360,FALSE,FALSE,"society","dplace","SCCS115","Manchu","Ed3",,"SCCS115",,"manc1252","Manchu",50,125.5,1915,
+"AE05","Miao","Asia","East Asia","Intensive Agriculturalists",11,2587,FALSE,FALSE,"society","dplace","Ed4","Miao","Ed4",,,,"horn1235","Horned Miao",26,107,1940,
+"AE09","Monguor","Asia","East Asia","Intensive Agriculturalists",6,4156,FALSE,FALSE,"society","dplace","Eb2","Tu","Eb2",,,,"tuuu1240","Monguoric",39,100,1920,"D-PLACE codes Tu to Monguoric (tuuu1240), which Glottolog 5.4 treats as a family of two languages, Mongghul and Mangghuer"
+"AA05","North Korea","Asia","East Asia","Not Assigned",1,1,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"AB43","Okayama","Asia","East Asia","Intensive Agriculturalists",18,4111,FALSE,FALSE,"society","dplace","SCCS117","Japanese","Ed5",,"SCCS117",,"nucl1643","Japanese",34.67,133.67,1950,
+"AC07","Okinawans","Asia","East Asia","Intensive Agriculturalists",23,7297,FALSE,TRUE,"society","dplace","Ed7","Okinawans","Ed7",,,,"cent2126","Central Okinawan",26.16,127.8,1950,
+"AF18","People's Republic of China","Asia","East Asia","Not Assigned",1,2,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"AD06","Taiwan (after 1945)","Asia","East Asia","Not Assigned",2,96,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"AD01","Taiwan (up to 1945)","Asia","East Asia","Not Assigned",1,57,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"AD07","Taiwan Hakka","Asia","East Asia","Not Assigned",1,135,FALSE,FALSE,"society","glottolog",,,,,,,"hakk1236","Hakka Chinese",24.7,121,,"approximate coordinates; Glottolog places this variety elsewhere"
+"AD05","Taiwan Hokkien","Asia","East Asia","Intensive Agriculturalists",72,16932,TRUE,FALSE,"society","glottolog",,,,,,,"minn1241","Min Nan Chinese",23.7,120.9,,"approximate coordinates; Glottolog places this variety elsewhere"
+"AE04","Yi","Asia","East Asia","Intensive Agriculturalists",10,1141,FALSE,FALSE,"society","dplace","SCCS67","Lolo","Ed2",,"SCCS67",,"sich1238","Sichuan Yi",27.5,103.5,1910,
+"RY02","Chukchee","Asia","North Asia","Pastoralists",13,3649,TRUE,FALSE,"society","dplace","SCCS121","Chukchi","Ec3",,"SCCS121",,"chuk1273","Chukchi",66.5,179.6,1900,
+"RU05","Evenks","Asia","North Asia","Not Assigned",1,3,FALSE,FALSE,"society","manual","ec16","Evenk","ec16",,,,"even1259","Evenki",55,112,1890,
+"RR02","Historical Siberia","Asia","North Asia","Not Assigned",1,12,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"RY03","Itelmen","Asia","North Asia","Not Assigned",1,17,FALSE,FALSE,"society","manual","ec13","Itelmen","ec13",,,,"itel1242","West Itelmen",54.98,161.79,1710,
+"RY04","Koryaks","Asia","North Asia","Primarily Hunter-gatherers",8,2822,FALSE,FALSE,"society","dplace","Ec5","Koryak","Ec5",,,,"kory1246","Koryak",61.99,164.24,1900,
+"RU41","Nenets","Asia","North Asia","Primarily Hunter-gatherers",14,1905,FALSE,FALSE,"society","dplace","SCCS53","Yurak-Samoyeds","Ec4",,"SCCS53",,"nene1249","Tundra Nenets",68,51.5,1894,
+"RX02","Nivkh","Asia","North Asia","Primarily Hunter-gatherers",8,2807,FALSE,FALSE,"society","dplace","SCCS119","Nivkh","Ec1",,"SCCS119","B25","gily1242","Amur Nivkh",53,142,1890,
+"RU04","Samoyed","Asia","North Asia","Primarily Hunter-gatherers",16,2060,FALSE,FALSE,"cluster","none",,,,"ec12",,,,,,,,"covers Nenets, Enets, Nganasan, Selkup and Kamas; SCCS53 and EA Ec4 belong to RU41 Nenets"
+"RV02","Yakut","Asia","North Asia","Other Subsistence Combinations",18,3336,TRUE,FALSE,"society","dplace","Ec2","Yakut","Ec2",,,,"yaku1245","Sakha",65,125,1900,
+"RV03","Yukaghir","Asia","North Asia","Primarily Hunter-gatherers",8,1583,FALSE,FALSE,"society","dplace","SCCS120","Yukaghir","Ec6",,"SCCS120","B26","nort2745","Northern Yukaghir",64.75,153.5,1850,
+"AZ02","Andamans","Asia","South Asia","Hunter-gatherers",15,3741,TRUE,FALSE,"society","dplace","SCCS79","Andamanese","Eh1",,"SCCS79","B8","akab1249","Akabea",12,93,1860,
+"AW50","Badaga","Asia","South Asia","Intensive Agriculturalists",11,2660,FALSE,FALSE,"society","glottolog",,,,,,,"bada1257","Badaga",11.3094,76.5974,,
+"AT02","Baluchi","Asia","South Asia","Pastoralists",1,20,FALSE,FALSE,"society","none",,,,,,,,,,,,"Balochi variety not stated (western, southern or eastern); left blank"
+"AW69","Bengali","Asia","South Asia","Intensive Agriculturalists",32,8978,FALSE,TRUE,"society","dplace","Ef2","Bengali","Ef2",,,,"beng1280","Bengali",23,88,1940,
+"AW25","Bhil","Asia","South Asia","Agro-pastoralists",8,1474,FALSE,FALSE,"society","dplace","Ef5","Bhil","Ef5",,,,"bhil1251","Bhili",22,74,1900,
+"AV07","Burusho","Asia","South Asia","Intensive Agriculturalists",9,2997,FALSE,FALSE,"society","dplace","SCCS64","Burusho","Ee2",,"SCCS64",,"buru1296","Burushaski",36.43,74.58,1934,
+"AR05","Garo","Asia","South Asia","Horticulturalists",35,4766,TRUE,FALSE,"society","dplace","SCCS69","Garo","Ei1",,"SCCS69",,"garo1247","Garo",26,91,1955,
+"AW32","Gond","Asia","South Asia","Other Subsistence Combinations",8,6635,FALSE,FALSE,"society","dplace","SCCS60","Madia","Eg3","Eg13","SCCS60",,"mari1414","Maria (India)",19.63,80.92,1938,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"AV04","Kashmiri","Asia","South Asia","Commercial Economy",14,4231,FALSE,FALSE,"society","dplace","Ef8","Kashmiri","Ef8",,,,"kash1277","Kashmiri",34,75,1950,
+"AW11","Kerala","Asia","South Asia","Intensive Agriculturalists",36,7292,FALSE,FALSE,"society","dplace","Eg6","Kerala","Eg6",,,,"mala1464","Malayalam",11,76,1799,
+"AR07","Khasi","Asia","South Asia","Agro-pastoralists",23,2385,TRUE,FALSE,"society","dplace","Ei8","Khasi","Ei8",,,,"khas1269","Khasi",26,92,1900,
+"AW37","Kol","Asia","South Asia","Intensive Agriculturalists",4,1186,FALSE,FALSE,"society","dplace","Eg8","Kol","Eg8",,,,"mund1320","Mundari",22,85,1940,
+"AR20","Mara","Asia","South Asia","Horticulturalists",3,1162,FALSE,FALSE,"society","dplace","SCCS70","Maras","Ei4",,"SCCS70",,"mara1382","Mara",22.33,93,1930,
+"AZ07","Nicobarese","Asia","South Asia","Other Subsistence Combinations",11,1386,FALSE,FALSE,"society","dplace","SCCS78","Nicobarese","Eh5",,"SCCS78",,"carn1240","Car Nicobarese",7,93.75,1870,
+"AW42","Santal","Asia","South Asia","Intensive Agriculturalists",11,7349,TRUE,FALSE,"society","dplace","SCCS62","Santal","Ef1",,"SCCS62",,"sant1410","Santali",23.5,87.17,1940,
+"AX04","Sinhalese","Asia","South Asia","Intensive Agriculturalists",11,5177,TRUE,FALSE,"society","dplace","Eh6","Sinhalese","Eh6",,,,"sinh1246","Sinhala",7,80,1950,
+"AW16","Tamil","Asia","South Asia","Intensive Agriculturalists",49,16077,FALSE,TRUE,"society","dplace","Eg2","Tamil","Eg2",,,,"tami1289","Tamil",11,79,1880,
+"AW17","Telugu","Asia","South Asia","Intensive Agriculturalists",4,1977,FALSE,FALSE,"society","dplace","Eg10","Telugu","Eg10",,,,"telu1262","Telugu",18,79,1950,
+"AW60","Toda","Asia","South Asia","Pastoralists",10,4306,FALSE,FALSE,"society","dplace","SCCS61","Toda","Eg4",,"SCCS61",,"toda1252","Toda",11.5,76.5,1900,
+"AW19","Uttar Pradesh","Asia","South Asia","Intensive Agriculturalists",12,866,FALSE,FALSE,"society","dplace","SCCS63","Uttar Pradesh","Ef11",,"SCCS63",,"bhoj1244","Bhojpuri",25.92,83,1945,
+"AX05","Vedda","Asia","South Asia","Hunter-gatherers",4,1770,FALSE,FALSE,"society","dplace","SCCS80","Vedda","Eh4",,"SCCS80","B10","vedd1240","Veddah",7.75,81.25,1860,
+"AT03","West Punjabi","Asia","South Asia","Intensive Agriculturalists",15,2586,FALSE,FALSE,"society","dplace","SCCS59","Punjabi","Ea13",,"SCCS59",,"west2386","Western Panjabi",32.5,74,1950,
+"OF05","Alorese","Asia","Southeast Asia","Horticulturalists",5,1980,FALSE,FALSE,"society","dplace","SCCS89","Alorese","Ic2",,"SCCS89",,"abui1241","Abui",-8.33,124.67,1938,
+"OC05","Bahau","Asia","Southeast Asia","Not Assigned",2,9,FALSE,FALSE,"society","glottolog",,,,,,,"baha1257","Bahau",0.30801,115.332,,
+"OF07","Balinese","Asia","Southeast Asia","Intensive Agriculturalists",26,3539,FALSE,FALSE,"society","dplace","SCCS84","Balinese","Ib3",,"SCCS84",,"bali1278","Balinese",-8.5,115.33,1958,
+"AP04","Burmans","Asia","Southeast Asia","Intensive Agriculturalists",16,4436,FALSE,FALSE,"society","dplace","SCCS71","Burmese","Ei3",,"SCCS71",,"nucl1310","Burmese",22,95.67,1965,
+"AM04","Cambodians","Asia","Southeast Asia","Intensive Agriculturalists",26,5055,FALSE,FALSE,"society","dplace","SCCS75","Ancient Khmer","Ej15","Ej5","SCCS75",,"oldk1249","Old Khmer",13,103.83,1292,"D-PLACE links several EA societies to this OWC; used the SCCS society; SCCS75 is Angkor-period Khmer (focal year 1292); EA Ej5 is the modern society"
+"AO07","Central Thai","Asia","Southeast Asia","Intensive Agriculturalists",38,14851,TRUE,FALSE,"society","dplace","SCCS76","Thai","Ej9",,"SCCS76",,"thai1261","Thai",14,100.85,1955,
+"OG11","Eastern Toraja","Asia","Southeast Asia","Horticulturalists",6,5487,TRUE,FALSE,"society","dplace","SCCS87","Toradja","Ic5",,"SCCS87",,"pamo1252","Pamona",-2,121,1910,
+"OF09","Flores","Asia","Southeast Asia","Horticulturalists",1,45,FALSE,FALSE,"region","none",,,,,,,,,,,,"island file; several languages"
+"OC06","Iban","Asia","Southeast Asia","Horticulturalists",38,12701,TRUE,FALSE,"society","dplace","SCCS85","Iban","Ib1",,"SCCS85",,"iban1264","Iban",2,113,1950,
+"OA19","Ifugao","Asia","Southeast Asia","Intensive Agriculturalists",30,9784,TRUE,FALSE,"society","dplace","SCCS112","Ifugao","Ia3",,"SCCS112",,"tuwa1243","Tuwali Ifugao",16.83,121.17,1910,
+"OE05","Javanese","Asia","Southeast Asia","Intensive Agriculturalists",40,14551,FALSE,FALSE,"society","dplace","SCCS83","Javanese","Ib2",,"SCCS83",,"java1254","Javanese",-7.7,112.22,1954,
+"AP06","Kachin","Asia","Southeast Asia","Horticulturalists",9,2404,FALSE,FALSE,"society","dplace","Ei5","Kachin","Ei5",,,,"kach1280","Southern Jinghpaw",26,97,1940,
+"AP07","Karen","Asia","Southeast Asia","Other Subsistence Combinations",11,2942,FALSE,FALSE,"society","dplace","Ei7","Karen","Ei7",,,,"pwow1235","Pwo Western Karen",17.12,97.19,1910,
+"OG05","Loinang","Asia","Southeast Asia","Not Assigned",1,4,FALSE,FALSE,"society","glottolog",,,,,,,"salu1253","Saluan",-0.873,122.746,,"Loinang speak Saluan"
+"OG06","Makassar","Asia","Southeast Asia","Not Assigned",1,38,FALSE,FALSE,"society","dplace","Ic1","Macassarese","Ic1",,,,"maka1311","Makasar",-5.31,119.69,1940,
+"AN05","Malays","Asia","Southeast Asia","Intensive Agriculturalists",22,6852,FALSE,FALSE,"society","dplace","SCCS82","Negri Sembilan","Ej16","Ej8","SCCS82",,"nege1240","Negeri Sembilan Malay",2.58,102.25,1958,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"OD09","Mentawaians","Asia","Southeast Asia","Horticulturalists",15,1112,FALSE,TRUE,"society","dplace","Ib7","Mentaweians","Ib7",,,,"ment1249","Mentawai",-2.93,100.23,1920,
+"OG07","Mori-Laki","Asia","Southeast Asia","Not Assigned",1,7,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"Mori (mori1268/mori1269) and Laki (tola1247)"
+"OC10","Punan","Asia","Southeast Asia","Not Assigned",1,1,FALSE,FALSE,"society","manual","Ib9","Punan","Ib9",,,,"puna1275","Punan Bah-Biau",3,115,1950,"Punan is several groups; EA Ib9 matched by name"
+"AM35","Rhade","Asia","Southeast Asia","Intensive Agriculturalists",4,418,FALSE,FALSE,"society","dplace","SCCS74","Rade","Ej10",,"SCCS74",,"rade1240","Rade",13,108,1962,
+"AM28","Rmeet","Asia","Southeast Asia","Horticulturalists",8,1413,FALSE,FALSE,"society","dplace","SCCS72","Lamet","Ej1",,"SCCS72",,"lame1256","Lamet",20,100.67,1940,
+"OC13","Rungus Dusun","Asia","Southeast Asia","Horticulturalists",15,2575,FALSE,TRUE,"society","glottolog",,,,,,,"rung1259","Rungus",6.83989,116.743,,"Glottolog lists Rungus Dusun among the names of Rungus"
+"OA08","Sama-Bajau","Asia","Southeast Asia","Primarily Hunter-gatherers",14,3492,FALSE,FALSE,"society","dplace","SCCS86","Badjau Tawi-Tawi","Ia13",,"SCCS86",,"sout2918","Southern Sama",5,120,1963,
+"AN06","Semai","Asia","Southeast Asia","Horticulturalists",23,6130,FALSE,FALSE,"society","dplace","Ej14","Senoi","Ej14",,,,"sema1266","Semai",4,102,1960,
+"AN07","Semang","Asia","Southeast Asia","Hunter-gatherers",6,3087,FALSE,FALSE,"society","dplace","SCCS77","Semang","Ej3",,"SCCS77","B9","kens1248","Kensiu",5,101.25,1925,
+"OG13","Southern Toraja","Asia","Southeast Asia","Intensive Agriculturalists",7,2779,FALSE,FALSE,"society","glottolog",,,,,,,"tora1261","Toraja-Sa'dan",-2.97144,119.829,,"Glottolog lists South Toraja among the names of Toraja-Sa'dan"
+"OH18","Tobelo","Asia","Southeast Asia","Horticulturalists",11,1434,FALSE,FALSE,"society","dplace","SCCS88","Tobelorese","Ic10",,"SCCS88",,"tobe1252","Tobelo",2,127.94,1900,
+"AM11","Vietnamese","Asia","Southeast Asia","Intensive Agriculturalists",84,22819,FALSE,FALSE,"society","dplace","SCCS73","Annamese","Ej4",,"SCCS73",,"viet1252","Vietnamese",20.5,106.25,1930,
+"OG12","Western Toraja","Asia","Southeast Asia","Not Assigned",2,50,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"Kruyt's West Toradja; several Kaili-Pamona languages"
+"ES14","British (1485-1603)","Europe","British Isles","Agro-pastoralists",5,3681,FALSE,FALSE,"society","glottolog",,,,,,,"stan1293","English",53,-1,,"historical England"
+"ES03","British (1714-1815)","Europe","British Isles","Intensive Agriculturalists",8,6266,FALSE,FALSE,"society","glottolog",,,,,,,"stan1293","English",53,-1,,"historical England"
+"ES10","Highland Scots","Europe","British Isles","Other Subsistence Combinations",26,9218,TRUE,FALSE,"society","glottolog",,,,,,,"scot1245","Scottish Gaelic",56.7574,-5.24366,,"Scottish Gaelic used as the Highland heritage language; eHRAF profile: English official since 1754, Gaelic in parts of the west"
+"ER06","Rural Irish","Europe","British Isles","Agro-pastoralists",33,6218,FALSE,FALSE,"society","dplace","SCCS51","Irish","Cg3",,"SCCS51",,"iris1253","Irish",53.5,-10,1932,
+"EA02","Historical Poland","Europe","Central Europe","Not Assigned",1,11,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"RG04","Estonians","Europe","Eastern Europe","Not Assigned",1,8,FALSE,FALSE,"society","manual","ch16","Estonians","ch16",,,,"esto1258","Estonian",59,26,1908,
+"RA02","Historical Russia","Europe","Eastern Europe","Not Assigned",1,6,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"RB04","Letts","Europe","Eastern Europe","Not Assigned",1,23,FALSE,FALSE,"society","manual","ch21","Latvians","ch21",,,,"latv1249","Latvian",57,24,1881,"Letts is an older English name for the Latvians (ch21)"
+"RB05","Lithuanians","Europe","Eastern Europe","Not Assigned",1,1,FALSE,FALSE,"society","manual","Ch9","Lithuanians","Ch9",,,,"lith1251","Lithuanian",55,24,1930,
+"RF10","Russians","Europe","Eastern Europe","Commercial Economy",38,12918,FALSE,FALSE,"society","dplace","SCCS54","Russians","Ch11",,"SCCS54",,"russ1263","Russian",52.67,41.33,1955,
+"EQ02","Early Icelanders","Europe","Scandinavia","Other Subsistence Combinations",24,1909,FALSE,FALSE,"society","dplace","Cg2","Icelanders","Cg2",,,,"icel1247","Icelandic",64,-20,1100,
+"EM02","Historical Denmark","Europe","Scandinavia","Not Assigned",1,1,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"EO02","Historical Finland","Europe","Scandinavia","Not Assigned",2,78,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"EN02","Historical Sweden","Europe","Scandinavia","Not Assigned",1,63,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"EQ01","Icelanders","Europe","Scandinavia","Other Subsistence Combinations",23,2080,FALSE,TRUE,"society","glottolog",,,,,,,"icel1247","Icelandic",63.4837,-19.0212,,"EA Cg2 is linked to EQ02 Early Icelanders"
+"EP04","Saami","Europe","Scandinavia","Pastoralists",24,13854,TRUE,FALSE,"society","dplace","SCCS52","Sami","Cg4",,"SCCS52",,"nort2671","North Saami",68.7,21.5,1950,
+"EG01","Albanians","Europe","Southeastern Europe","Intensive Agriculturalists",13,1912,FALSE,FALSE,"society","dplace","SCCS48","Gheg","Ce1",,"SCCS48",,"gheg1238","Gheg Albanian",42,20.17,1910,
+"EF09","Bosnian Muslims","Europe","Southeastern Europe","Commercial Economy",10,2879,FALSE,FALSE,"society","glottolog",,,,,,,"bosn1245","Bosnian Standard",43.859,17.046,,"Glottolog treats Bosnian, Croatian and Serbian as dialects of one language (sout1528), which EF04, EF06 and EF09 share"
+"EF04","Croats","Europe","Southeastern Europe","Commercial Economy",6,2038,FALSE,FALSE,"society","glottolog",,,,,,,"croa1245","Croatian Standard",45.555,15.982,,"Glottolog treats Bosnian, Croatian and Serbian as dialects of one language (sout1528), which EF04, EF06 and EF09 share"
+"EF01","Former Yugoslavia","Europe","Southeastern Europe","Not Assigned",1,1,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"EH01","Greeks","Europe","Southeastern Europe","Intensive Agriculturalists",96,12705,FALSE,TRUE,"society","dplace","Ce7","Greeks","Ce7",,,,"mode1248","Modern Greek",39,23,1950,
+"EF05","Montenegrins","Europe","Southeastern Europe","Agro-pastoralists",5,1993,FALSE,FALSE,"society","glottolog",,,,,,,"mont1282","Montenegrin Standard",42.8,19.3,,"approximate coordinates; Glottolog places Montenegrin in Bosnia"
+"EF06","Serbs","Europe","Southeastern Europe","Intensive Agriculturalists",39,12012,TRUE,FALSE,"society","dplace","Ch1","Serbs","Ch1",,,,"serb1264","Serbian Standard",44,20,1950,"Glottolog treats Bosnian, Croatian and Serbian as dialects of one language (sout1528), which EF04, EF06 and EF09 share"
+"EF07","Slovenes","Europe","Southeastern Europe","Intensive Agriculturalists",4,1353,FALSE,FALSE,"society","glottolog",,,,,,,"slov1268","Slovenian",46.2543,14.7766,,
+"EX08","Basques","Europe","Southern Europe","Agro-pastoralists",18,9640,FALSE,FALSE,"society","dplace","SCCS50","Spanish Basques","Ce8","Ce4","SCCS50",,"west1508","Western Low Navarrese",43.25,-1.67,1934,"D-PLACE links several EA societies to this OWC; used the SCCS society; HRAF EA table pairs EX08 with Ce04 French Basques; SCCS50 and its EA sibling Ce8 are Spanish Basques"
+"EI09","Imperial Romans","Europe","Southern Europe","Intensive Agriculturalists",16,7151,FALSE,FALSE,"society","dplace","SCCS49","Ancient Romans","Ce3",,"SCCS49",,"lati1261","Latin",41.67,13.5,110,
+"SX01","Cubans","Middle America and the Caribbean","Caribbean","Not Assigned",1,43,FALSE,FALSE,"society","glottolog",,,,,,,"cuba1237","Cuban Spanish",22,-79.5,,"approximate coordinates; Glottolog places this variety elsewhere"
+"SV02","Dominican Republic","Middle America and the Caribbean","Caribbean","Not Assigned",1,54,FALSE,FALSE,"society","glottolog",,,,,,,"domi1242","Dominican Spanish",18.8,-70.2,,"national culture file treated like Cubans; approximate coordinates"
+"SV03","Haitians","Middle America and the Caribbean","Caribbean","Commercial Economy",12,4799,FALSE,FALSE,"society","dplace","SCCS160","Haitians","Sb9",,"SCCS160",,"hait1244","Haitian",18.83,-72.17,1935,
+"SY01","Jamaicans","Middle America and the Caribbean","Caribbean","Commercial Economy",14,5341,FALSE,FALSE,"society","glottolog",,,,,,,"jama1262","Jamaican Creole English",18.13,-77.2612,,"eHRAF gives English as the official language and Jamaican Creole as commonly spoken; coded to Jamaican Creole"
+"ST13","Kalinago","Middle America and the Caribbean","Caribbean","Primarily Hunter-gatherers",17,1879,FALSE,FALSE,"society","dplace","SCCS161","Callinago","Sb1",,"SCCS161",,"isla1278","Kalinago",15.41,-61.27,1650,
+"SU01","Puerto Ricans (Island)","Middle America and the Caribbean","Caribbean","Commercial Economy",21,9062,FALSE,FALSE,"society","glottolog",,,,,,,"puer1238","Puerto Rican Spanish",18.2,-66.5,,"approximate coordinates; Glottolog places this variety elsewhere"
+"SA12","Garifuna","Middle America and the Caribbean","Central America","Horticulturalists",23,8143,FALSE,FALSE,"society","dplace","Sa7","Garifuna","Sa7",,,,"gari1256","Garifuna",16,-89,1940,
+"SB05","Kuna","Middle America and the Caribbean","Central America","Horticulturalists",28,10329,TRUE,FALSE,"society","dplace","SCCS158","Guna","Sa1",,"SCCS158",,"sanb1242","San Blas Kuna",9.25,-78.5,1927,
+"SA15","Miskito","Middle America and the Caribbean","Central America","Primarily Hunter-gatherers",10,2214,FALSE,FALSE,"society","dplace","SCCS156","Miskito","Sa9",,"SCCS156",,"misk1235","Mískito",15.16,-84.29,1921,
+"SA19","Talamancans","Middle America and the Caribbean","Central America","Other Subsistence Combinations",8,1040,FALSE,FALSE,"society","dplace","SCCS157","Bribri","Sa5",,"SCCS157",,"brib1243","Bribri",9,-83.25,1917,
+"NU07","Aztecs","Middle America and the Caribbean","Central Mexico","Intensive Agriculturalists",28,12684,FALSE,FALSE,"society","dplace","SCCS153","Aztec","Nj2",,"SCCS153",,"clas1250","Classical Nahuatl",19,-99.17,1520,
+"NU46","Nahua","Middle America and the Caribbean","Central Mexico","Other Subsistence Combinations",5,3294,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"several Nahuatl varieties"
+"NU30","Popoluca","Middle America and the Caribbean","Central Mexico","Horticulturalists",4,737,FALSE,FALSE,"society","dplace","SCCS154","Sierra Popoluca","Nj3",,"SCCS154",,"high1276","Highland Popoluca",18.25,-94.83,1940,
+"NU34","Tarascans","Middle America and the Caribbean","Central Mexico","Intensive Agriculturalists",16,4803,FALSE,FALSE,"society","dplace","Nj8","Tarasco","Nj8",,,,"pure1242","Purepecha",19,-101,1500,
+"NU44","Zapotec","Middle America and the Caribbean","Central Mexico","Horticulturalists",24,10466,FALSE,FALSE,"society","dplace","Nj10","Zapotec","Nj10",,,,"yala1267","Yalálag Zapotec",17,-96,1940,
+"NW08","Mam Maya","Middle America and the Caribbean","Maya Area","Horticulturalists",8,2525,FALSE,FALSE,"society","dplace","Sa8","Mam","Sa8",,,,"mamm1241","Mam",15,-92,1930,
+"NV10","Maya (Yucatán Peninsula)","Middle America and the Caribbean","Maya Area","Horticulturalists",17,8321,FALSE,TRUE,"society","dplace","Sa6","Yucatec Maya","Sa6",,,,"yuca1254","Yucatec Maya",18,-90,1520,
+"NV03","Prehistoric Yucatan","Middle America and the Caribbean","Maya Area","Not Assigned",1,4,FALSE,FALSE,"region","none",,,,,,,,,,,,"archaeological file"
+"NW10","Quiché Maya","Middle America and the Caribbean","Maya Area","Intensive Agriculturalists",9,2658,FALSE,FALSE,"society","dplace","SCCS155","K'iche'","Sa13",,"SCCS155",,"kich1262","K'iche'",15,-91,1930,
+"NV09","Tzeltal","Middle America and the Caribbean","Maya Area","Horticulturalists",12,3085,TRUE,FALSE,"society","dplace","Sa2","Tzeltal","Sa2",,,,"tzel1254","Tzeltal",17,-92,1940,
+"NV11","Tzotzil","Middle America and the Caribbean","Maya Area","Not Assigned",1,1,FALSE,FALSE,"society","glottolog",,,,,,,"tzot1259","Tzotzil",16.6362,-92.7388,,
+"NV01","Yucatan","Middle America and the Caribbean","Maya Area","Not Assigned",2,14,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"NU19","Huichol","Middle America and the Caribbean","Northern Mexico","Other Subsistence Combinations",25,5030,FALSE,FALSE,"society","dplace","SCCS152","Huichol","Ni3",,"SCCS152",,"huic1243","Huichol",22,-105,1890,
+"NU31","Seri","Middle America and the Caribbean","Northern Mexico","Hunter-gatherers",16,4117,FALSE,FALSE,"society","dplace","Ni4","Seri","Ni4",,,"B143","seri1257","Seri",29,-112,1900,
+"NU33","Tarahumara","Middle America and the Caribbean","Northern Mexico","Agro-pastoralists",12,6299,TRUE,FALSE,"society","dplace","Ni1","Tarahumara","Ni1",,,,"cent2131","Central Tarahumara",28,-107,1930,
+"MH07","Babylonians","Middle East","Middle East","Intensive Agriculturalists",14,3166,FALSE,FALSE,"society","dplace","SCCS45","Babylonians","Cj4",,"SCCS45",,"akka1240","Akkadian",32.58,44.75,-1750,
+"MA10","Basseri","Middle East","Middle East","Pastoralists",3,511,FALSE,FALSE,"society","dplace","SCCS58","Basseri","Ea6",,"SCCS58",,"bass1257","Basseri",29,53,1958,
+"MJ04","Bedouin","Middle East","Middle East","Pastoralists",6,2479,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"several Bedouin groups"
+"MA01","Iran","Middle East","Middle East","Intensive Agriculturalists",65,15030,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"MH01","Iraq","Middle East","Middle East","Not Assigned",1,2,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"MF01","Israelis","Middle East","Middle East","Commercial Economy",20,10894,FALSE,FALSE,"society","glottolog",,,,,,,"hebr1245","Modern Hebrew",31.1056,35.0179,,"eHRAF's collection concentrates on the Jewish inhabitants, with Israeli Arabs under Palestinians (M013); coded to Modern Hebrew"
+"MF07","Israelites","Middle East","Middle East","Intensive Agriculturalists",18,5578,FALSE,FALSE,"society","dplace","SCCS44","Hebrews","Cj3",,"SCCS44",,"anci1244","Ancient Hebrew",31.18,34.92,-621,
+"MG01","Jordan","Middle East","Middle East","Not Assigned",1,2,FALSE,FALSE,"society","dplace","Cj6","Jordanians","Cj6",,,,"sout3123","South Levantine Arabic",32,36,1950,
+"MA11","Kurds","Middle East","Middle East","Pastoralists",13,3223,TRUE,FALSE,"society","dplace","SCCS57","Kurd","Ci11",,"SCCS57",,"cent1972","Central Kurdish",36.5,44.5,1951,
+"MA12","Lur","Middle East","Middle East","Agro-pastoralists",8,4032,FALSE,FALSE,"society","glottolog",,,,,,,"nort2645","Northern Luri",32.5438,47.916,,"eHRAF profile: Northern and Southern Luri; Northern Luri used for the Luristan core; EA Ea8 Bakhtiari is separate"
+"M004","Middle East--Graeco-Roman Period","Middle East","Middle East","Not Assigned",2,10,FALSE,FALSE,"region","none",,,,,,,,,,,,"historical regional file"
+"M013","Palestinians","Middle East","Middle East","Commercial Economy",40,15747,FALSE,FALSE,"society","glottolog",,,,,,,"sout3123","South Levantine Arabic",31.9,35.2,,"approximate coordinates; Glottolog places this variety elsewhere"
+"MD04","Rwala Bedouin","Middle East","Middle East","Pastoralists",4,2772,FALSE,FALSE,"society","dplace","SCCS46","Rwala","Cj2",,"SCCS46",,"east2690","Eastern Egyptian Bedawi Arabic",33.25,38.5,1913,"D-PLACE note: HRAF summary suggests Najdi Arabic (najd1235) rather than Eastern Egyptian Bedawi Arabic"
+"MB01","Turks","Middle East","Middle East","Commercial Economy",30,6345,FALSE,FALSE,"society","dplace","SCCS47","Turks","Ci5",,"SCCS47",,"nucl1301","Turkish",39.33,34.25,1950,
+"MH10","Yazidis","Middle East","Middle East","Not Assigned",1,9,FALSE,FALSE,"society","glottolog",,,,,,,"nort2641","Northern Kurdish",37,43,,"Yazidis mostly speak Kurmanji"
+"ML01","Yemenis","Middle East","Middle East","Not Assigned",1,27,FALSE,FALSE,"society","dplace","Cj9","Yemeni","Cj9",,,,"sana1295","Sanaani Arabic",15,45,1950,
+"NA06","Aleut","North America","Arctic and Subarctic","Hunter-gatherers",62,5765,FALSE,FALSE,"society","dplace","SCCS123","Aleut","Na9",,"SCCS123","B298","east2533","Eastern Aleut",55,-162.85,1824,
+"NA10","Alutiiq","North America","Arctic and Subarctic","Hunter-gatherers",35,6870,FALSE,TRUE,"society","dplace","Na10","Chugach","Na10",,,"B297","chug1254","Chugach",60.72,-146.49,1930,
+"ND07","Chipewyans","North America","Arctic and Subarctic","Hunter-gatherers",58,10034,FALSE,FALSE,"society","dplace","Na30","Dene","Na30",,,"B355","chip1261","Chipewyan",60,-105,1880,
+"ND08","Copper Inuit","North America","Arctic and Subarctic","Hunter-gatherers",38,9520,TRUE,FALSE,"society","dplace","SCCS124","Copper Inuit","Na3",,"SCCS124","B381","copp1244","Inuinnaqtun",68.72,-112.53,1915,
+"NA07","Eyak","North America","Arctic and Subarctic","Hunter-gatherers",4,1228,FALSE,FALSE,"society","dplace","SCCS130","Eyak","Nb5",,"SCCS130","B295","eyak1241","Eyak",60.5,-145,1890,
+"ND09","Hare","North America","Arctic and Subarctic","Hunter-gatherers",11,2910,FALSE,FALSE,"society","manual","B352","Hare",,,,"B352","nort2942","North Slavey",67.47,-125,1860,"not in the EA; linked to Binford's Hare (B352)"
+"NA08","Ingalik","North America","Arctic and Subarctic","Hunter-gatherers",9,5155,FALSE,FALSE,"society","dplace","SCCS122","Deg Xit'an","Na8",,"SCCS122","B357","dege1248","Degexit'an",62.5,-159.5,1885,
+"NH06","Innu","North America","Arctic and Subarctic","Hunter-gatherers",26,5251,FALSE,FALSE,"society","dplace","SCCS125","Montagnais","Na32","Na5","SCCS125","B342","mont1268","Montagnais",50,-74,1910,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"ND12","Kaska","North America","Arctic and Subarctic","Hunter-gatherers",6,2176,FALSE,FALSE,"society","dplace","SCCS129","Kaska","Na4","Na27","SCCS129","B346","kask1239","Kaska",60,-131,1900,"HRAF EA table also lists Na27 Tahltan"
+"NG06","Ojibwa","North America","Arctic and Subarctic","Hunter-gatherers",75,28496,TRUE,FALSE,"society","dplace","SCCS127","Northern Saulteaux","Na33","Na34;Na35;Na36;Na37;Na39;Ne14","SCCS127","B332","alba1270","Albany River Ojibwa",52,-95.5,1930,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"ND14","Slavey","North America","Arctic and Subarctic","Hunter-gatherers",10,1573,FALSE,FALSE,"society","dplace","SCCS128","DeneTha","Na17",,"SCCS128","B345","sout2959","South Slavey",62,-122,1940,
+"NG08","Western Woods Cree","North America","Arctic and Subarctic","Hunter-gatherers",8,628,FALSE,FALSE,"society","glottolog",,,,,,,"swam1239","Swampy Cree",56,-95,,"Smith's Western Woods Cree are the western Swampy, Rocky and Bush Cree; coded to Swampy Cree, the language of the file's one community study, Mason on the Oxford House band; the Rocky Cree speak Woods Cree (wood1236)"
+"NN08","Cherokee","North America","Eastern Woodlands","Other Subsistence Combinations",53,14931,FALSE,FALSE,"society","dplace","Ng5","Cherokee","Ng5",,,,"cher1273","Cherokee",36,-83,1750,
+"NN11","Creek","North America","Eastern Woodlands","Primarily Hunter-gatherers",6,2040,FALSE,FALSE,"society","dplace","SCCS145","Muscogee","Ng3",,"SCCS145",,"cree1270","Creek",32.93,-86,1800,
+"NM07","Delaware","North America","Eastern Woodlands","Primarily Hunter-gatherers",23,5081,FALSE,FALSE,"society","dplace","Ng6","Delaware","Ng6",,,,"unam1242","Unami",41,-75,1700,
+"NM04","Eastern Woodland Native Americans","North America","Eastern Woodlands","Not Assigned",2,5,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"NP05","Fox","North America","Eastern Woodlands","Other Subsistence Combinations",48,4780,FALSE,FALSE,"society","dplace","Nf7","Fox","Nf7",,,,"mesk1242","Meskwaki",45,-95,1830,
+"NG05","Huron/Wendat","North America","Eastern Woodlands","Other Subsistence Combinations",20,4224,FALSE,FALSE,"society","dplace","SCCS144","Huron","Ng1",,"SCCS144",,"wyan1247","Huron-Wyandot",44.5,-79,1634,
+"NM08","Iroquoians","North America","Eastern Woodlands","Not Assigned",1,23,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"several Iroquoian peoples"
+"NM09","Iroquois","North America","Eastern Woodlands","Horticulturalists",54,16475,TRUE,FALSE,"society","dplace","Ng10","Seneca","Ng10",,,,"sene1264","Seneca",43,-77,1750,
+"NP07","Kickapoo","North America","Eastern Woodlands","Not Assigned",1,1,FALSE,FALSE,"society","manual","Nf15","Kickapoo","Nf15",,,,"kick1244","Kickapoo",43,-90,1870,
+"NJ05","Mi'kmaq","North America","Eastern Woodlands","Hunter-gatherers",11,3302,FALSE,FALSE,"society","dplace","SCCS126","Mi'kmaq","Na41",,"SCCS126","B329","mikm1235","Mi'kmaq",46.99,-65,1650,
+"NP09","Miami","North America","Eastern Woodlands","Not Assigned",1,6,FALSE,FALSE,"society","manual","Nf4","Myaamia","Nf4",,,,"miam1252","Miami",40,-86,1720,"the EA calls Nf4 Miami; D-PLACE renames it Myaamia"
+"NO08","Natchez","North America","Eastern Woodlands","Other Subsistence Combinations",9,1559,FALSE,FALSE,"society","dplace","SCCS146","Natchez","Ng7",,"SCCS146",,"natc1249","Natchez",31.5,-91.42,1718,
+"NP11","Sac","North America","Eastern Woodlands","Not Assigned",1,16,FALSE,FALSE,"society","glottolog",,,,,,,"mesk1242","Meskwaki",44,-89,,"Sauk; Glottolog files Sauk under Meskwaki"
+"NN16","Seminole","North America","Eastern Woodlands","Horticulturalists",40,10405,FALSE,FALSE,"society","dplace","Ng2","Seminole","Ng2",,,,"mika1239","Mikasuki",27,-81,1940,
+"NN17","Shawnee","North America","Eastern Woodlands","Not Assigned",1,2,FALSE,FALSE,"society","manual","Nf13","Shawnee","Nf13",,,,"shaw1249","Shawnee",37,-85,1820,
+"NP12","Winnebago/Ho-Chunk","North America","Eastern Woodlands","Primarily Hunter-gatherers",8,2022,FALSE,FALSE,"society","dplace","Nf2","Ho Chunk","Nf2",,,,"hoch1243","Ho-Chunk",44,-88,1850,
+"NR06","Chinookans of the Lower Columbia River","North America","Northwest Coast and California","Hunter-gatherers",11,3450,FALSE,TRUE,"society","dplace","Nb19","Lower Chinook","Nb19",,,"B274","chin1286","Clatsop-Shoalwater Chinook",45.99,-123.77,1850,
+"NE09","Haida","North America","Northwest Coast and California","Hunter-gatherers",14,4463,FALSE,FALSE,"society","dplace","SCCS131","Haida","Nb1",,"SCCS131","B290","nort2938","Northern Haida",54,-132.5,1875,
+"NE05","Heiltsuk","North America","Northwest Coast and California","Not Assigned",1,1,FALSE,FALSE,"society","manual","Nb23","Heiltsuk","Nb23",,,"B283","bell1263","Bella Bella",52,-128,1880,
+"NS17","Modoc","North America","Northwest Coast and California","Not Assigned",1,56,FALSE,FALSE,"society","manual","Nc9","Modoc","Nc9",,,"B188","klam1254","Klamath-Modoc",42,-122,1860,
+"NE11","Nuu-chah-nulth","North America","Northwest Coast and California","Hunter-gatherers",17,4053,FALSE,FALSE,"society","dplace","Nb11","Nuu chah nulth","Nb11","Nb24",,"B273","nuuc1236","Nuu-chah-nulth",49.16,-125.85,1880,"D-PLACE links several EA societies to this OWC; picked by name"
+"NE06","Nuxalk","North America","Northwest Coast and California","Hunter-gatherers",11,4328,FALSE,FALSE,"society","dplace","SCCS132","Nuxalk","Nb9",,"SCCS132","B291","bell1243","Bella Coola",52.33,-126.5,1880,
+"NS18","Pomo","North America","Northwest Coast and California","Hunter-gatherers",31,7231,FALSE,TRUE,"society","dplace","SCCS135","Eastern Pomo","Nc18","Nc17;Nc19","SCCS135","B158;B159","east2545","Eastern Pomo",39,-123,1850,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"NR17","Quinault","North America","Northwest Coast and California","Hunter-gatherers",9,2681,FALSE,TRUE,"society","dplace","Nb25","Quinault","Nb25",,,"B278","quin1251","Quinault",47.42,-124.16,1860,
+"NR26","Southern Coast Salish","North America","Northwest Coast and California","Hunter-gatherers",15,3835,FALSE,FALSE,"society","dplace","SCCS133","Twana","Nb2","Nb17","SCCS133","B271","twan1247","Twana",47.43,-123.25,1860,"HRAF EA table also lists Nb17 Puyallup"
+"NR21","Tillamook","North America","Northwest Coast and California","Hunter-gatherers",7,1584,FALSE,FALSE,"society","manual","Nb20","Tillamook","Nb20",,,"B281","till1254","Tillamook",44.75,-123.72,1870,"eHRAF marks as EA but D-PLACE has no HRAF link"
+"NA12","Tlingit","North America","Northwest Coast and California","Hunter-gatherers",29,18802,TRUE,FALSE,"society","dplace","Nb22","Tlingit","Nb22",,,"B292","tlin1245","Tlingit",58.12,-133.92,1880,
+"NE15","Tsimshian","North America","Northwest Coast and California","Not Assigned",1,7,FALSE,FALSE,"society","manual","Nb7","Tsimshian","Nb7",,,"B289","nucl1649","Southern-Coastal Tsimshian",54.64,-130.25,1880,
+"NS22","Tubatulabal","North America","Northwest Coast and California","Hunter-gatherers",5,753,FALSE,FALSE,"society","dplace","Nc2","Tübalulabal","Nc2",,,"B152","tuba1278","Tübatulabal",39,-118,1850,
+"NS29","Yokuts","North America","Northwest Coast and California","Hunter-gatherers",24,5805,FALSE,TRUE,"society","dplace","SCCS136","Southern Valley Yokuts","Nc24","Nc25;Nc3","SCCS136","B148","vall1251","Valley Yokuts",35,-119.5,1850,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"NS30","Yuki","North America","Northwest Coast and California","Hunter-gatherers",19,3044,FALSE,TRUE,"society","dplace","Nc7","Yuki","Nc7","Nc15",,"B171","yuki1243","Northern Yukian",40,-123,1850,"D-PLACE links several EA societies to this OWC; picked by name"
+"NS31","Yurok","North America","Northwest Coast and California","Hunter-gatherers",13,2664,FALSE,FALSE,"society","dplace","SCCS134","Yurok","Nb4",,"SCCS134","B186","yuro1248","Yurok",41.5,-124,1850,
+"NQ06","Arapaho","North America","Plains and Plateau","Hunter-gatherers",22,6938,FALSE,FALSE,"society","dplace","Ne9","Arapaho","Ne9",,,"B246","arap1274","Arapaho",40,-103,1860,
+"NF04","Assiniboine","North America","Plains and Plateau","Hunter-gatherers",21,4847,FALSE,TRUE,"society","dplace","Ne11","Assiniboine","Ne11",,,"B257","assi1247","Assiniboine",48,-106,1870,
+"NF06","Blackfoot","North America","Plains and Plateau","Hunter-gatherers",44,16978,TRUE,FALSE,"society","dplace","Ne12","Blackfoot","Ne12","Ne13;Ne18",,"B256","pieg1239","Piegan",51,-112,1850,"D-PLACE links several EA societies to this OWC; picked by name"
+"NO06","Comanche","North America","Plains and Plateau","Hunter-gatherers",20,7661,FALSE,FALSE,"society","dplace","SCCS147","Comanche","Ne3",,"SCCS147","B241","coma1245","Comanche",34,-101.5,1870,
+"NQ10","Crow","North America","Plains and Plateau","Hunter-gatherers",25,4552,FALSE,FALSE,"society","dplace","Ne4","Crow","Ne4",,,"B248","crow1244","Crow",45,-108,1870,
+"NQ13","Gros Ventre","North America","Plains and Plateau","Hunter-gatherers",8,3618,FALSE,FALSE,"society","dplace","SCCS140","Gros Ventre","Ne1",,"SCCS140","B253","gros1243","Gros Ventre",48,-108,1880,
+"NQ14","Hidatsa","North America","Plains and Plateau","Intensive Agriculturalists",11,3060,FALSE,FALSE,"society","dplace","SCCS141","Hidatsa","Ne15",,"SCCS141",,"hida1246","Hidatsa",47,-101,1836,
+"NR10","Klamath","North America","Plains and Plateau","Hunter-gatherers",12,3931,TRUE,FALSE,"society","dplace","SCCS138","Klamath","Nc8",,"SCCS138","B189","klam1254","Klamath-Modoc",42.63,-121.67,1860,
+"NF08","Kutenai","North America","Plains and Plateau","Hunter-gatherers",13,1641,FALSE,FALSE,"society","dplace","SCCS139","Kutenai","Nd7",,"SCCS139","B250","kute1249","Kutenai",49,-116.67,1890,
+"NQ21","Omaha","North America","Plains and Plateau","Primarily Hunter-gatherers",8,3467,FALSE,FALSE,"society","dplace","SCCS143","Omaha","Nf3",,"SCCS143",,"omah1248","Omaha",41.43,-96.5,1860,
+"NQ22","Osage","North America","Plains and Plateau","Primarily Hunter-gatherers",12,2022,FALSE,FALSE,"society","glottolog",,,,,,,"osag1243","Osage",36.7828,-96.2949,,
+"NQ18","Pawnee","North America","Plains and Plateau","Other Subsistence Combinations",23,9838,TRUE,FALSE,"society","dplace","SCCS142","Pawnee","Nf6",,"SCCS142",,"pawn1254","Pawnee",42,-100,1867,
+"NP04","Prairie Native Americans","North America","Plains and Plateau","Not Assigned",1,5,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"NF12","Stoney","North America","Plains and Plateau","Hunter-gatherers",9,1550,FALSE,FALSE,"society","glottolog",,,,,,,"ston1242","Stoney",51.1939,-114.984,,
+"NK04","African Americans","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",26,14819,FALSE,FALSE,"diaspora","glottolog",,,,,,,"afri1276","African American Vernacular English",,,,
+"NM06","Amish","North America","Regional, Ethnic and Diaspora Cultures","Intensive Agriculturalists",31,8072,FALSE,FALSE,"diaspora","glottolog",,,,,,,"amis1245","Amish Pennsylvania German",,,,
+"NK09","Arab Americans","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",32,5035,FALSE,FALSE,"diaspora","none",,,,,,,,,,,,"mixed Arabic varieties"
+"NC05","Arab Canadians","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",6,1914,FALSE,FALSE,"diaspora","none",,,,,,,,,,,,"mixed Arabic varieties"
+"N018","Basque Americans","North America","Regional, Ethnic and Diaspora Cultures","Pastoralists",10,3723,FALSE,FALSE,"diaspora","glottolog",,,,,,,"basq1248","Basque",,,,
+"NO12","Cajuns","North America","Regional, Ethnic and Diaspora Cultures","Other Subsistence Combinations",19,7978,FALSE,FALSE,"diaspora","glottolog",,,,,,,"caju1238","Cajun French",,,,
+"N007","Chicanos","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",58,22449,FALSE,FALSE,"diaspora","glottolog",,,,,,,"mexi1248","Mexican Spanish",,,,
+"NK06","Chinese Americans","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",16,11425,FALSE,FALSE,"diaspora","none",,,,,,,,,,,,"mixed Chinese varieties"
+"NC04","Chinese Canadians","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",7,3729,FALSE,FALSE,"diaspora","none",,,,,,,,,,,,"mixed Chinese varieties"
+"NK08","Cuban Americans","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",23,4116,FALSE,FALSE,"diaspora","glottolog",,,,,,,"cuba1237","Cuban Spanish",,,,
+"NK14","Dinka in the United States","North America","Regional, Ethnic and Diaspora Cultures","Not Assigned",3,99,FALSE,FALSE,"diaspora","none",,,,,,,,,,,,"Dinka variety not stated"
+"NN23","Gullah Geechee","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",15,5495,FALSE,FALSE,"diaspora","glottolog",,,,,,,"gull1241","Sea Island Creole English",,,,
+"NK07","Haitian Americans","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",12,2499,FALSE,FALSE,"diaspora","glottolog",,,,,,,"hait1244","Haitian",,,,
+"N010","Italian Americans","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",66,19276,FALSE,FALSE,"diaspora","glottolog",,,,,,,"ital1282","Italian",,,,
+"NC06","Italian Canadians","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",23,4305,FALSE,FALSE,"diaspora","glottolog",,,,,,,"ital1282","Italian",,,,
+"N019","Korean Americans","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",18,5844,FALSE,FALSE,"diaspora","glottolog",,,,,,,"kore1280","Korean",,,,
+"N016","North American Armenians","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",10,4250,FALSE,FALSE,"diaspora","none",,,,,,,,,,,,"Western or Eastern Armenian"
+"N011","North American Hasidic Jews","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",35,8928,FALSE,FALSE,"diaspora","glottolog",,,,,,,"east2295","Eastern Yiddish",,,,
+"N009","North American Hmong","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",34,10098,FALSE,FALSE,"diaspora","none",,,,,,,,,,,,"Hmong Daw and Hmong Njua"
+"NK10","Nuer in the United States","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",13,2170,FALSE,FALSE,"diaspora","glottolog",,,,,,,"nuer1246","Nuer",,,,
+"NK05","Puerto Ricans (Mainland)","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",50,14087,FALSE,FALSE,"diaspora","glottolog",,,,,,,"puer1238","Puerto Rican Spanish",,,,
+"N017","Serbian Americans","North America","Regional, Ethnic and Diaspora Cultures","Commercial Economy",11,2037,FALSE,FALSE,"diaspora","glottolog",,,,,,,"serb1264","Serbian Standard",,,,
+"NT08","Chiricahua Apache","North America","Southwest and Basin","Hunter-gatherers",6,2682,FALSE,FALSE,"society","dplace","SCCS148","Chiricahua","Nh1",,"SCCS148","B242","mesc1238","Mescalero-Chiricahua Apache",32,-109.5,1870,
+"NT14","Havasupai","North America","Southwest and Basin","Other Subsistence Combinations",12,2423,FALSE,FALSE,"society","dplace","SCCS150","Havasupai","Nd3",,"SCCS150",,"hava1249","Havasupai",35.83,-112.17,1918,
+"NT09","Hopi","North America","Southwest and Basin","Intensive Agriculturalists",65,28910,TRUE,FALSE,"society","dplace","Nh18","Hopi","Nh18",,,,"hopi1249","Hopi",36,-111,1920,
+"NT26","Jicarilla Apache","North America","Southwest and Basin","Primarily Hunter-gatherers",26,4351,FALSE,FALSE,"society","dplace","Nh16","Jicarilla","Nh16",,,,"jica1244","Jicarilla Apache",36,-104,1870,
+"NT43","Maricopa","North America","Southwest and Basin","Primarily Hunter-gatherers",7,1315,FALSE,FALSE,"society","manual","Nh5","Maricopa","Nh5",,,,"mari1440","Maricopa",33,-113,1850,"D-PLACE gives Nh5 the HRAF code NT15"
+"NT25","Mescalero Apache","North America","Southwest and Basin","Hunter-gatherers",28,6436,FALSE,FALSE,"society","manual","Nh15","Mescalero","Nh15",,,,"mesc1238","Mescalero-Chiricahua Apache",33,-103,1870,"eHRAF marks as EA but D-PLACE has no HRAF link"
+"NT24","Mormons","North America","Southwest and Basin","Commercial Economy",63,13086,FALSE,FALSE,"diaspora","glottolog",,,,,,,"stan1293","English",,,,"religious group rather than diaspora; English is not a meaningful tree tip"
+"NT13","Navajo","North America","Southwest and Basin","Agro-pastoralists",250,57373,FALSE,FALSE,"society","dplace","Nh3","Navajo","Nh3",,,,"nava1243","Navajo",37,-110,1930,
+"NR13","Northern Paiute","North America","Southwest and Basin","Hunter-gatherers",13,2118,FALSE,FALSE,"society","dplace","SCCS137","Wadadokado","Nd22","Nd24;Nd26;Nd27","SCCS137","B231","nort1551","North Northern Paiute",43.5,-119,1870,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"NU79","O'odham","North America","Southwest and Basin","Other Subsistence Combinations",17,5055,FALSE,FALSE,"society","dplace","SCCS151","Tohono O'odham","Ni2","Ni6","SCCS151",,"toho1246","Tohono O'odam",32,-112,1910,"HRAF EA table also lists Ni06 Pima"
+"NT18","Tewa Pueblos","North America","Southwest and Basin","Intensive Agriculturalists",17,2851,FALSE,FALSE,"society","dplace","Nh11","San Ildefonso","Nh11",,,,"sani1273","San Ildefonso",36,-106,1900,
+"NT19","Ute","North America","Southwest and Basin","Hunter-gatherers",25,6351,FALSE,FALSE,"society","dplace","Nd2","Southern Ute","Nd2",,,"B222","utee1244","Ute",38,-109,1860,
+"NT21","Western Apache","North America","Southwest and Basin","Primarily Hunter-gatherers",49,14363,FALSE,FALSE,"society","dplace","Nh17","Western Apache","Nh17",,,,"west2615","Western Apache",34,-110,1870,
+"NT38","Zia Pueblo","North America","Southwest and Basin","Intensive Agriculturalists",9,2362,FALSE,TRUE,"society","dplace","Nh25","Sia","Nh25",,,,"ziaa1251","Zia (United States)",36,-107,1920,
+"NT23","Zuni","North America","Southwest and Basin","Intensive Agriculturalists",33,9478,FALSE,FALSE,"society","dplace","SCCS149","Zuni","Nh4",,"SCCS149",,"zuni1245","Zuni",35.67,-108.75,1880,
+"OI08","Aranda","Oceania","Australia","Hunter-gatherers",47,4938,TRUE,FALSE,"society","dplace","SCCS91","Northern Aranda","Id1",,"SCCS91","B124","east2379","Eastern Arrernte",-24.25,133.5,1896,
+"OI05","Australian Aborigines","Oceania","Australia","Not Assigned",1,3,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"OI20","Tiwi","Oceania","Australia","Hunter-gatherers",12,2452,FALSE,FALSE,"society","dplace","SCCS90","Tiwi","Id3",,"SCCS90","B95","tiwi1244","Tiwi",-11.38,131,1929,
+"OL04","D'Entrecasteaux","Oceania","Melanesia","Not Assigned",1,40,FALSE,FALSE,"region","none",,,,,,,,,,,,"island file; several languages"
+"OP04","Kanak","Oceania","Melanesia","Intensive Agriculturalists",9,2411,FALSE,FALSE,"society","dplace","SCCS103","Ajie","Ih5",,"SCCS103",,"ajie1238","Ajië",-21.33,165.67,1845,
+"OJ29","Kapauku","Oceania","Melanesia","Intensive Agriculturalists",10,2901,TRUE,FALSE,"society","dplace","SCCS94","Mee","Ie1",,"SCCS94",,"ekar1243","Ekari",-4,136,1955,
+"OJ82","Kimam","Oceania","Melanesia","Intensive Agriculturalists",3,839,FALSE,FALSE,"society","dplace","SCCS93","Kimam","Ie18",,"SCCS93",,"kima1246","Kimaama",-7.5,138.5,1960,
+"OJ13","Kwoma","Oceania","Melanesia","Other Subsistence Combinations",6,1844,FALSE,FALSE,"society","dplace","SCCS95","Kwoma","Ie12",,"SCCS95",,"kwom1262","Kwoma",-4.17,142.67,1937,
+"OM24","Lesu","Oceania","Melanesia","Other Subsistence Combinations",8,1021,FALSE,FALSE,"society","dplace","SCCS97","Lesu","Ig4",,"SCCS97",,"nots1237","Notsi",-2.71,151,1930,
+"OL05","Louisiades","Oceania","Melanesia","Not Assigned",1,2,FALSE,FALSE,"region","none",,,,,,,,,,,,"island file; several languages"
+"OO12","Malekula","Oceania","Melanesia","Horticulturalists",10,4035,FALSE,TRUE,"region","none",,,,"Ih2",,,,,,,,"island file; several languages; HRAF EA table lists Ih02 Seniang for one Malekula group"
+"OM06","Manus","Oceania","Melanesia","Hunter-gatherers",15,5408,FALSE,FALSE,"society","dplace","SCCS96","Manus","Ig9",,"SCCS96",,"tita1241","Titan",-2.17,147.17,1929,
+"OL01","Massim","Oceania","Melanesia","Not Assigned",3,49,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"OJ01","New Guinea","Oceania","Melanesia","Not Assigned",1,4,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"OL07","Northeastern Massim","Oceania","Melanesia","Other Subsistence Combinations",13,2490,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file; several languages"
+"OJ23","Orokaiva","Oceania","Melanesia","Other Subsistence Combinations",32,6325,FALSE,FALSE,"society","dplace","SCCS92","Orokaiva","Ie9",,"SCCS92",,"orok1269","Orokaiva",-8.5,148,1925,
+"OO17","Sa","Oceania","Melanesia","Horticulturalists",4,397,FALSE,FALSE,"society","dplace","SCCS101","Bunlap","Ih3",,"SCCS101",,"saaa1241","Sa",-15.95,168.22,1953,
+"ON13","Santa Cruz Islanders","Oceania","Melanesia","Horticulturalists",13,1354,FALSE,FALSE,"society","dplace","Ih9","Santa Cruz Islanders","Ih9",,,,"natu1246","Natügu",-10.73,165.85,1930,
+"ON19","Siwai","Oceania","Melanesia","Agro-pastoralists",8,3635,FALSE,FALSE,"society","dplace","SCCS99","Siuai","Ig1",,"SCCS99",,"siwa1245","Siwai",-6.76,155.45,1939,
+"ON26","Tinputz","Oceania","Melanesia","Other Subsistence Combinations",4,1876,FALSE,FALSE,"society","manual","Ig3","Kurtatchi","Ig3",,,,"tinp1237","Tinputz",-5.6,154.91,1930,"HRAF EA table gives Ig03; D-PLACE links Ig3 to the old code ON06"
+"OL06","Trobriands","Oceania","Melanesia","Other Subsistence Combinations",57,14724,TRUE,FALSE,"society","dplace","SCCS98","Trobriands","Ig2",,"SCCS98",,"kili1267","Kilivila",-8.54,151.01,1914,
+"OJ27","Wogeo","Oceania","Melanesia","Other Subsistence Combinations",19,1988,FALSE,FALSE,"society","dplace","Ie4","Wogeo","Ie4",,,,"woge1237","Wogeo",-3.24,144.1,1930,
+"OR15","Belau","Oceania","Micronesia","Other Subsistence Combinations",27,6911,FALSE,FALSE,"society","dplace","SCCS111","Palauans","If1",,"SCCS111",,"pala1344","Palauan",7.5,134.5,1947,"focal year: D-PLACE 1947, HRAF SCCS table 1873"
+"OR19","Chuuk","Oceania","Micronesia","Other Subsistence Combinations",31,8065,TRUE,FALSE,"society","dplace","SCCS109","Trukese","If2",,"SCCS109",,"chuu1238","Chuukese",7.34,151.6,1947,
+"OR06","Kiribati","Oceania","Micronesia","Primarily Hunter-gatherers",29,3284,FALSE,FALSE,"society","dplace","SCCS107","Makin","If14",,"SCCS107",,"bana1287","Banaban",3.38,172.99,1890,"HRAF SCCS table gives no date; D-PLACE uses Banaban, a Gilbertese dialect, for Makin"
+"OR11","Marshallese","Oceania","Micronesia","Other Subsistence Combinations",16,3767,FALSE,FALSE,"society","dplace","SCCS108","Marshallese - Jaluit Atoll","If17","If12;If3","SCCS108",,"rali1241","Rälik",6.28,169.49,1900,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"OR20","Ulithi","Oceania","Micronesia","Other Subsistence Combinations",3,2686,FALSE,FALSE,"society","manual","If9","Ulithians","If9",,,,"ulit1238","Ulithian",10.02,139.79,1900,"HRAF EA table gives If09; D-PLACE has no HRAF code on If9"
+"OR21","Woleai Region","Oceania","Micronesia","Other Subsistence Combinations",25,5928,FALSE,FALSE,"society","dplace","If4","Ifaluk","If4","If16",,,"nucl1479","Nuclear Woleaian",7.25,144.46,1940,"HRAF EA table also lists If16 Lamotrek"
+"OR22","Yapese","Oceania","Micronesia","Other Subsistence Combinations",28,6335,FALSE,FALSE,"society","dplace","SCCS110","Yapese","If6",,"SCCS110",,"yape1248","Yapese",9.52,138.16,1910,
+"OQ12","Bau Fijians","Oceania","Polynesia","Primarily Hunter-gatherers",8,2634,FALSE,FALSE,"society","dplace","SCCS102","Mbau Fijians","Ih14",,"SCCS102",,"bauu1243","Bau (Fijian)",-18,178.58,1840,
+"OQ01","Fiji","Oceania","Polynesia","Not Assigned",1,5,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"OV05","Hawaiians","Oceania","Polynesia","Other Subsistence Combinations",28,14506,FALSE,FALSE,"society","dplace","Ij6","Hawaiians","Ij6",,,,"hawa1245","Hawaiian",19.89,-155.83,1800,
+"OQ06","Lau Fijians","Oceania","Polynesia","Other Subsistence Combinations",13,3750,TRUE,FALSE,"society","dplace","Ih4","Lau","Ih4",,,,"laua1243","Lauan",-17.74,-179.31,1920,
+"OZ04","Maori","Oceania","Polynesia","Primarily Hunter-gatherers",12,7019,FALSE,FALSE,"society","dplace","SCCS104","Māori","Ij2",,"SCCS104",,"maor1246","Maori",-35.33,174.17,1820,
+"OX06","Marquesas","Oceania","Polynesia","Other Subsistence Combinations",8,3301,FALSE,FALSE,"society","dplace","SCCS105","Marquesans","Ij3",,"SCCS105",,"nort2845","North Marquesan",-8.92,-140.17,1800,
+"OY02","Rapa Nui","Oceania","Polynesia","Horticulturalists",22,2985,FALSE,FALSE,"society","dplace","Ij9","Easter Islanders","Ij9",,,,"rapa1244","Rapanui",-27.12,-109.36,1860,
+"OU08","Samoans","Oceania","Polynesia","Horticulturalists",16,8510,FALSE,FALSE,"society","dplace","SCCS106","Upolu Samoans","Ii14","Ii1","SCCS106",,"samo1305","Samoan",-13.94,-171.77,1829,"HRAF EA table also lists Ii01 Samoans; SCCS106 is Upolu (1829)"
+"OT11","Tikopia","Oceania","Polynesia","Other Subsistence Combinations",30,7681,TRUE,FALSE,"society","dplace","SCCS100","Tikopia","Ii2",,"SCCS100",,"tiko1237","Tikopia",-12.29,168.83,1930,
+"OU09","Tongans","Oceania","Polynesia","Horticulturalists",112,20545,FALSE,FALSE,"society","dplace","Ii12","Tongans","Ii12",,,,"tong1325","Tonga (Tonga Islands)",-19.74,-175.07,1920,
+"OQ10","Viti Levu","Oceania","Polynesia","Not Assigned",1,2,FALSE,FALSE,"region","none",,,,,,,,,,,,"island file"
+"OQ09","Viti-i-Loma","Oceania","Polynesia","Not Assigned",1,5,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"SC05","Achagua","South America","Amazon and Orinoco","Not Assigned",1,2,FALSE,FALSE,"society","glottolog",,,,,,,"acha1250","Achagua",4.38649,-72.2005,,
+"SE06","Amahuaca","South America","Amazon and Orinoco","Other Subsistence Combinations",9,1220,FALSE,FALSE,"society","dplace","SCCS170","Amahuaca","Se8",,"SCCS170",,"amah1246","Amahuaca",-10.33,-72.25,1960,
+"SS05","Auake","South America","Amazon and Orinoco","Not Assigned",1,7,FALSE,FALSE,"society","glottolog",,,,,,,"arut1244","Arutani",4.0673594,-62.8676118,,"Glottolog lists Auake among the names of Arutani"
+"SP06","Aueto","South America","Amazon and Orinoco","Not Assigned",1,3,FALSE,FALSE,"society","manual","Si9","Aweti","Si9",,,,"awet1244","Awetí",-12,-54,1940,"the EA calls Si9 Aueto; D-PLACE renames it Aweti"
+"SP07","Bakairi","South America","Amazon and Orinoco","Other Subsistence Combinations",9,3072,FALSE,FALSE,"society","dplace","Si3","Bacairi","Si3",,,,"baka1277","Bakairí",-14,-55,1940,
+"SR09","Barama River Carib","South America","Amazon and Orinoco","Primarily Hunter-gatherers",3,890,FALSE,FALSE,"society","dplace","SCCS164","Barama River Carib","Sc3",,"SCCS164",,"mura1272","Murato",7.42,-60.17,1932,
+"SQ27","Barauna","South America","Amazon and Orinoco","Not Assigned",1,2,FALSE,FALSE,"society","glottolog",,,,,,,"bare1276","Baré",1.91649,-66.828,,"Glottolog lists Barauna as a name for Baré"
+"SS13","Bari","South America","Amazon and Orinoco","Not Assigned",1,6,FALSE,FALSE,"society","glottolog",,,,,,,"bari1297","Barí",9.08497,-72.9353,,"EA Sb3 Barí (Motilon) not linked: D-PLACE notes its focus is the Iroka, a Yukpa group"
+"SD18","Canelos Quichua","South America","Amazon and Orinoco","Horticulturalists",4,982,FALSE,FALSE,"society","glottolog",,,,,,,"nort2973","Northern Pastaza Quichua",-1.88573,-76.0389,,"Glottolog lists Canelos Quichua among the names of Northern Pastaza Quichua"
+"SR07","Cariban Indians","South America","Amazon and Orinoco","Not Assigned",1,3,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"several Cariban peoples"
+"SC14","Guahibo","South America","Amazon and Orinoco","Not Assigned",1,4,FALSE,FALSE,"society","manual","Sc4","Guahibo","Sc4",,,"B39","guah1255","Sikuani",5,-69,1950,
+"SD09","Jivaro","South America","Amazon and Orinoco","Horticulturalists",31,3858,FALSE,FALSE,"society","dplace","SCCS169","Shuar","Se3",,"SCCS169",,"shua1257","Shuar",-3,-78,1920,
+"SS20","Makiritare","South America","Amazon and Orinoco","Not Assigned",2,19,FALSE,FALSE,"society","manual","Sc16","Ye'kuana","Sc16",,,,"maqu1238","Ye'kwana",3,-65,1920,"Glottolog lists Makiritare among the names of Ye'kwana, the language of EA Sc16 Yekuana"
+"SP01","Mato Grosso","South America","Amazon and Orinoco","Not Assigned",1,70,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"SQ13","Mundurucu","South America","Amazon and Orinoco","Primarily Hunter-gatherers",17,2879,FALSE,FALSE,"society","dplace","SCCS166","Munduruku","Sd1",,"SCCS166",,"mund1330","Mundurukú",-6.5,-56.5,1850,
+"SP17","Nambicuara","South America","Amazon and Orinoco","Primarily Hunter-gatherers",13,1182,FALSE,FALSE,"society","dplace","SCCS174","Nambikwara","Si4",,"SCCS174","B45","sout2994","Southern Nambikuára",-13,-58.75,1940,
+"SR14","Ndyuka","South America","Amazon and Orinoco","Horticulturalists",17,5219,FALSE,FALSE,"society","manual","Sc18","Ndyuka","Sc18",,,,"ndyu1242","Aukan",5,-54,1960,
+"SF18","Otuke","South America","Amazon and Orinoco","Not Assigned",1,8,FALSE,FALSE,"society","glottolog",,,,,,,"otuk1240","Otuke",-15.2698,-59.6986,,
+"SS21","Panare","South America","Amazon and Orinoco","Not Assigned",1,7,FALSE,FALSE,"society","manual","Sc13","Panare","Sc13",,,,"enap1235","Panare",6,-66,1950,
+"SS16","Pemon","South America","Amazon and Orinoco","Other Subsistence Combinations",1,3,FALSE,FALSE,"society","dplace","Sc11","Camaracoto","Sc11",,,,"cama1252","Camaracoto",6,-63,1930,
+"SC18","Puinave","South America","Amazon and Orinoco","Not Assigned",1,2,FALSE,FALSE,"society","glottolog",,,,,,,"puin1248","Puinave",3.92974,-67.6886,,
+"SS19","Pumé","South America","Amazon and Orinoco","Other Subsistence Combinations",17,1198,FALSE,FALSE,"society","dplace","Sc2","Pumé","Sc2",,,"B38","pume1238","Pumé",7,-68,1950,
+"SS15","Saliva","South America","Amazon and Orinoco","Not Assigned",1,7,FALSE,FALSE,"society","glottolog",,,,,,,"sali1298","Sáliba",5.30115,-69.3843,,
+"SR15","Saramaka","South America","Amazon and Orinoco","Other Subsistence Combinations",7,5672,TRUE,FALSE,"society","dplace","SCCS165","Saramaccan ","Sc6",,"SCCS165",,"sara1340","Saramaccan",3.5,-55.75,1928,
+"SE26","Shipibo","South America","Amazon and Orinoco","Horticulturalists",24,2774,FALSE,TRUE,"society","manual","Se9","Shipibo-Conibo","Se9",,,,"ship1254","Shipibo-Conibo",-9,-74,1920,"the EA calls Se9 Conibo; D-PLACE renames it Shipibo-Conibo"
+"SF21","Sirionó","South America","Amazon and Orinoco","Hunter-gatherers",7,1163,FALSE,FALSE,"society","dplace","SCCS173","Sirionó","Se1",,"SCCS173","B43","siri1273","Sirionó",-14.5,-63.5,1942,
+"SQ20","Ticuna","South America","Amazon and Orinoco","Primarily Hunter-gatherers",4,929,FALSE,FALSE,"society","dplace","Se2","Ticuna","Se2",,,,"ticu1245","Ticuna",-3,-70,1940,
+"SP23","Trumai","South America","Amazon and Orinoco","Primarily Hunter-gatherers",3,463,FALSE,FALSE,"society","dplace","SCCS175","Trumai","Si2",,"SCCS175",,"trum1247","Trumai",-11.83,-53.67,1938,
+"SQ19","Tukano","South America","Amazon and Orinoco","Other Subsistence Combinations",18,7724,TRUE,TRUE,"society","dplace","SCCS167","Cubeo","Se5","Se12","SCCS167",,"cube1242","Cubeo",1.25,-70.5,1939,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"SS04","Venezuelan Indians","South America","Amazon and Orinoco","Not Assigned",1,8,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"SS18","Warao","South America","Amazon and Orinoco","Hunter-gatherers",39,5290,FALSE,FALSE,"society","dplace","SCCS162","Warao","Sc1",,"SCCS162",,"wara1303","Warao",9.08,-62,1935,
+"SP18","Waura","South America","Amazon and Orinoco","Not Assigned",1,28,FALSE,FALSE,"society","glottolog",,,,,,,"waur1244","Waurá",-13.296,-53.6971,,
+"SS22","Yabarana","South America","Amazon and Orinoco","Not Assigned",1,6,FALSE,FALSE,"society","manual","Sc7","Yabarana","Sc7",,,,"yaba1248","Yabarana",5,-66,1950,
+"SQ18","Yanoama","South America","Amazon and Orinoco","Horticulturalists",12,2442,TRUE,FALSE,"society","dplace","SCCS163","Yanomami","Sd9","Sd4;Sd6;Sd8","SCCS163",,"yano1261","Yanomamö",2.42,-65,1965,"D-PLACE links several EA societies to this OWC; used the SCCS society"
+"SP25","Yaruma","South America","Amazon and Orinoco","Not Assigned",1,91,FALSE,FALSE,"society","glottolog",,,,,,,"yaru1255","Yarumá",-11.6333,-52.8,,
+"SF05","Aymara","South America","Central Andes","Horticulturalists",17,5483,TRUE,FALSE,"society","dplace","SCCS172","Aymara","Sf2",,"SCCS172",,"cent2142","Central Aymara",-16,-69,1940,"D-PLACE SCCS172 coordinate (65.75 W) is in the Bolivian lowlands, not at Chucuito on Lake Titicaca; EA Sf2 coordinate used"
+"SE13","Inka","South America","Central Andes","Intensive Agriculturalists",25,8448,FALSE,FALSE,"society","dplace","SCCS171","Inca","Sf1",,"SCCS171",,"cusc1236","Cusco Quechua",-13.5,-72,1530,
+"SG04","Mapuche","South America","Central Andes","Intensive Agriculturalists",10,3638,FALSE,FALSE,"society","dplace","SCCS184","Mapuche","Sg2",,"SCCS184",,"mapu1245","Mapudungun",-38.5,-72.58,1950,
+"SD16","Otavalo Quichua","South America","Central Andes","Horticulturalists",4,1368,FALSE,FALSE,"society","glottolog",,,,,,,"imba1240","Imbabura Highland Quichua",0.31776,-78.3729,,"Glottolog lists Otavalo Quichua among the names of Imbabura Highland Quichua"
+"SE24","Quechua","South America","Central Andes","Not Assigned",1,5,FALSE,FALSE,"cluster","none",,,,,,,,,,,,"Quechua varieties"
+"SD15","Quito Quichua","South America","Central Andes","Agro-pastoralists",4,1062,FALSE,FALSE,"society","glottolog",,,,,,,"cald1236","Calderón Highland Quichua",-0.36205,-78.2587,,"eHRAF profile: Quichua of Quito canton, Pichincha; Calderón (Pichincha) Highland Quichua used"
+"SD17","Saraguro Quichua","South America","Central Andes","Agro-pastoralists",6,1782,FALSE,FALSE,"society","glottolog",,,,,,,"loja1235","Loja Highland Quichua",-3.69352,-79.29151,,"Glottolog lists Saraguro Quichua among the names of Loja Highland Quichua"
+"SF24","Uru-Chipaya","South America","Central Andes","Other Subsistence Combinations",11,1044,FALSE,FALSE,"society","dplace","Sf9","Uru","Sf9",,,,"uruu1244","Uru",-16,-69,1930,
+"SO11","Bahia Brazilians","South America","Eastern South America","Other Subsistence Combinations",10,5860,TRUE,FALSE,"society","glottolog",,,,,,,"braz1246","Brazilian Portuguese",-12.5,-41.7,,"EA Cf4 Brazilians is located at São Paulo so not linked; approximate coordinates; Glottolog places this variety elsewhere"
+"SP08","Bororo","South America","Eastern South America","Hunter-gatherers",11,2865,TRUE,FALSE,"society","dplace","Si1","Bororo","Si1",,,"B41","boro1282","Bororo",-16,-55,1920,
+"SN02","Botocudo","South America","Eastern South America","Hunter-gatherers",6,211,FALSE,FALSE,"society","dplace","SCCS178","Aimoré","Sj5",,"SCCS178","B48","kren1239","Borum",-19,-42.5,1884,
+"SO08","Canela","South America","Eastern South America","Primarily Hunter-gatherers",4,4077,FALSE,FALSE,"society","dplace","SCCS176","Canela","Sj4",,"SCCS176",,"cane1242","Central-Southern Timbira",-6.5,-46,1915,
+"SM04","Guaraní","South America","Eastern South America","Other Subsistence Combinations",10,2898,TRUE,FALSE,"society","dplace","SCCS181","Cayua","Sj10",,"SCCS181",,"mbya1239","Mbyá Guaraní",-23.5,-55,1890,
+"SP09","Karajá","South America","Eastern South America","Primarily Hunter-gatherers",10,1414,FALSE,FALSE,"society","dplace","Sj1","Carajá","Sj1",,,,"kara1500","Karajá",-12,-50,1950,
+"SP21","Suya","South America","Eastern South America","Not Assigned",1,2,FALSE,FALSE,"society","glottolog",,,,,,,"suya1243","Suyá",-11.5178,-53.0743,,
+"SP22","Tapirapé","South America","Eastern South America","Other Subsistence Combinations",10,1543,FALSE,FALSE,"society","dplace","Sd2","Tapirapé","Sd2",,,,"tapi1254","Tapirapé",-11,-52,1930,
+"SO09","Tupinamba","South America","Eastern South America","Primarily Hunter-gatherers",28,1663,FALSE,FALSE,"society","dplace","SCCS177","Tupinambá","Sj8",,"SCCS177",,"tupi1273","Tupinambá",-22.79,-44.5,1550,
+"SP26","Xavante","South America","Eastern South America","Primarily Hunter-gatherers",8,2520,FALSE,FALSE,"society","dplace","SCCS179","Shavante","Sj11",,"SCCS179",,"xava1240","Xavánte",-13.5,-51.5,1958,
+"SM03","Xokleng","South America","Eastern South America","Hunter-gatherers",7,853,FALSE,FALSE,"society","dplace","SCCS180","Aweikoma","Sj3",,"SCCS180","B50","xokl1240","Xokleng",-28,-50,1932,
+"SF01","Bolivia","South America","General South America","Not Assigned",1,26,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"SF02","Historical Bolivia","South America","General South America","Not Assigned",1,7,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"SD02","Historical Ecuador","South America","General South America","Not Assigned",1,4,FALSE,FALSE,"region","none",,,,,,,,,,,,"country file"
+"SD06","Chachi","South America","Northwestern South America","Other Subsistence Combinations",6,1800,FALSE,FALSE,"society","dplace","SCCS168","Chachi","Sf3",,"SCCS168",,"chac1249","Cha'palaa",1,-79,1908,
+"SC11","Chibcha","South America","Northwestern South America","Not Assigned",1,2,FALSE,FALSE,"society","manual","Sf6","Muisca","Sf6",,,,"chib1270","Chibcha",5,-72,1540,"the EA calls Sf6 Chibcha; D-PLACE renames it Muisca"
+"SC13","Goajiro","South America","Northwestern South America","Pastoralists",15,2839,FALSE,FALSE,"society","dplace","SCCS159","Wayuu","Sb6",,"SCCS159",,"wayu1243","Wayuu",11.92,-71.75,1947,
+"SC07","Kogi","South America","Northwestern South America","Horticulturalists",12,2265,TRUE,FALSE,"society","dplace","Sb2","Cágaba","Sb2",,,,"cogu1240","Cogui",11,-74,1940,
+"SC15","Páez","South America","Northwestern South America","Intensive Agriculturalists",1,1,FALSE,FALSE,"society","dplace","Sf5","Páez","Sf5",,,,"paez1247","Páez",3,-76,1900,
+"SI04","Abipón","South America","Southern South America","Hunter-gatherers",3,317,FALSE,FALSE,"society","dplace","SCCS183","Abipón","Sh3",,"SCCS183",,"abip1241","Abipon",-28,-59.5,1750,
+"SK16","Ayoreo","South America","Southern South America","Other Subsistence Combinations",1,34,FALSE,FALSE,"society","glottolog",,,,,,,"ayor1240","Ayoreo",-19.220055,-60.217495,,
+"SF10","Chiriguano","South America","Southern South America","Other Subsistence Combinations",17,3753,FALSE,FALSE,"society","dplace","Sh7","Guaraní","Sh7",,,,"east2555","Eastern Bolivian Guaraní",-20,-63,1900,
+"SK06","Chorote","South America","Southern South America","Hunter-gatherers",3,457,FALSE,FALSE,"society","dplace","Sh5","Choroti","Sh5",,,,"iyow1239","Forest Chorote",-22,-62,1910,
+"SK15","Enxet and Enlhet","South America","Southern South America","Hunter-gatherers",8,2240,FALSE,FALSE,"society","dplace","SCCS182","Lengua","Sh9",,"SCCS182",,"nort2971","Enlhet Norte",-23,-58.5,1889,
+"SK04","Gran Chaco","South America","Southern South America","Primarily Hunter-gatherers",2,85,FALSE,FALSE,"region","none",,,,,,,,,,,,"regional file"
+"SH02","Kawésqar","South America","Southern South America","Not Assigned",1,22,FALSE,FALSE,"society","manual","Sg5","Alacaluf","Sg5",,,"B53","qawa1238","Qawasqar",-52,-74,1900,"D-PLACE gives Kawésqar as another name for Sg5 Alacaluf"
+"SI07","Mataco","South America","Southern South America","Primarily Hunter-gatherers",9,3037,TRUE,FALSE,"society","dplace","Sh1","Wichí","Sh1",,,,"wich1264","Güisnay",-24,-63,1860,
+"SH04","Ona","South America","Southern South America","Hunter-gatherers",6,6009,TRUE,FALSE,"society","dplace","Sg3","Ona","Sg3",,,"B54","onaa1245","Selk'nam",-54,-69,1880,
+"SH05","Tehuelche","South America","Southern South America","Hunter-gatherers",9,1452,FALSE,FALSE,"society","dplace","SCCS185","Tehuelche","Sg4",,"SCCS185","B51","tehu1242","Tehuelche",-40.5,-68,1870,
+"SM05","Terena","South America","Southern South America","Primarily Hunter-gatherers",5,603,FALSE,FALSE,"society","manual","Sh2","Terena","Sh2",,,,"tere1279","Terena-Kinikinao-Chane",-21,-58,1850,"D-PLACE gives Sh2 the HRAF code SK07"
+"SI12","Toba","South America","Southern South America","Primarily Hunter-gatherers",1,95,FALSE,FALSE,"society","dplace","Sh8","Toba","Sh8",,,,"toba1269","Toba",-25,-60,1964,
+"SI13","Tonocote","South America","Southern South America","Not Assigned",1,46,FALSE,FALSE,"society","glottolog",,,,,,,"tono1235","Tonocoté",-27.45571,-64.63034,,
+"SI14","Vilela","South America","Southern South America","Not Assigned",1,17,FALSE,FALSE,"society","glottolog",,,,,,,"vile1241","Vilela",-24.9161,-62.52232,,
+"SH06","Yahgan","South America","Southern South America","Hunter-gatherers",6,4284,FALSE,FALSE,"society","dplace","SCCS186","Yahgan","Sg1",,"SCCS186","B55","yama1264","Yámana",-55.5,-69.5,1865,
+"WFJ2","Nuer Diaspora","World","Diaspora Cultures","Not Assigned",6,148,FALSE,FALSE,"diaspora","glottolog",,,,,,,"nuer1246","Nuer",,,,

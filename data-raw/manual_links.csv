@@ -1,0 +1,188 @@
+"owc","type","dplace_id","ea_other","glottocode","lat","lon","note"
+"FO11","society","Ae30",,,,,"EA Ae30 Bira (forest) used; EA also has Ae34 Plains Bira; D-PLACE codes Bira to Bila (bila1255), as for Mbuti"
+"FO01","region",,,,,,"country file"
+"FO31","society","Ai5",,,,,"the EA calls Ai5 Mamvu; Ethnologue gives Momvu as another name for Mamvu"
+"MN04","society","Ca6",,,,,
+"MQ19","society",,,"bert1249",,,"Berti language extinct; Darfur Berti now mostly speak Arabic"
+"FJ12","society","Aj11",,,,,"Dinka is several languages; EA Aj11 is Southwestern Dinka"
+"FL06","cluster",,,,,,"several forager groups"
+"FL07","cluster",,,,,,"Oromo groups; EA has Ca12 Gibe and Ca13 Macha"
+"FL13","cluster",,,,,,"Kalenjin groups; EA has Aj7 Nandi and Aj9 Kipsigis"
+"FL01","region",,,,,,"country file"
+"MP18","society","Ca13",,,,,
+"MO01","region",,,,,,"country file"
+"FN26","society","Aj28",,,,,
+"FK01","region",,,,,,"country file"
+"FY11","society","Eh10",,,,,
+"FX08","society","Ab19",,,,,"Ovambo is a cluster; EA Ab19 Ambo is coded to Ndonga"
+"FF23","society","Af28",,,,,"the EA calls Af28 Gbari; D-PLACE renames it Gbagyi"
+"FF34","society","Ah19",,,,,"the EA calls Ah19 Kadara; D-PLACE renames it Adara"
+"AU07","society",,,,,,"peripatetic; no language stated in eHRAF profile and no Glottolog match; left blank"
+"AH06","region",,,,,,"regional file"
+"RN02","society",,,"kara1467",,,
+"RP02","society",,,"kirg1245",,,
+"RO03","cluster",,,,,,"several Pamir peoples"
+"RO02","society",,,"taji1245",,,
+"RM02","society","Eb5",,,,,
+"AI04","society",,,"uigh1240",,,
+"RN05","society","Eb8",,,,,
+"AI01","region",,,,,,"regional file"
+"AF01","region",,,,,,"country file"
+"AA05","region",,,,,,"country file"
+"AF18","region",,,,,,"country file"
+"AD06","region",,,,,,"country file"
+"AD01","region",,,,,,"country file"
+"AD07","society",,,"hakk1236",24.7,121,"approximate coordinates; Glottolog places this variety elsewhere"
+"AD05","society",,,"minn1241",23.7,120.9,"approximate coordinates; Glottolog places this variety elsewhere"
+"RU05","society","ec16",,,,,
+"RR02","region",,,,,,"regional file"
+"RY03","society","ec13",,,,,
+"AW50","society",,,"bada1257",,,
+"AT02","society",,,,,,"Balochi variety not stated (western, southern or eastern); left blank"
+"OC05","society",,,"baha1257",,,
+"OF09","region",,,,,,"island file; several languages"
+"OG05","society",,,"salu1253",,,"Loinang speak Saluan"
+"OG07","cluster",,,,,,"Mori (mori1268/mori1269) and Laki (tola1247)"
+"OC10","society","Ib9",,,,,"Punan is several groups; EA Ib9 matched by name"
+"OC13","society",,,"rung1259",,,"Glottolog lists Rungus Dusun among the names of Rungus"
+"OG13","society",,,"tora1261",,,"Glottolog lists South Toraja among the names of Toraja-Sa'dan"
+"OG12","cluster",,,,,,"Kruyt's West Toradja; several Kaili-Pamona languages"
+"ES14","society",,,"stan1293",,,"historical England"
+"ES03","society",,,"stan1293",,,"historical England"
+"ES10","society",,,"scot1245",,,"Scottish Gaelic used as the Highland heritage language; eHRAF profile: English official since 1754, Gaelic in parts of the west"
+"EA02","region",,,,,,"country file"
+"RG04","society","ch16",,,,,
+"RA02","region",,,,,,"country file"
+"RB04","society","ch21",,,,,"Letts is an older English name for the Latvians (ch21)"
+"RB05","society","Ch9",,,,,
+"EM02","region",,,,,,"country file"
+"EO02","region",,,,,,"country file"
+"EN02","region",,,,,,"country file"
+"EQ01","society",,,"icel1247",,,"EA Cg2 is linked to EQ02 Early Icelanders"
+"EF09","society",,,"bosn1245",,,"Glottolog treats Bosnian, Croatian and Serbian as dialects of one language (sout1528), which EF04, EF06 and EF09 share"
+"EF04","society",,,"croa1245",,,"Glottolog treats Bosnian, Croatian and Serbian as dialects of one language (sout1528), which EF04, EF06 and EF09 share"
+"EF01","region",,,,,,"country file"
+"EF05","society",,,"mont1282",42.8,19.3,"approximate coordinates; Glottolog places Montenegrin in Bosnia"
+"EF07","society",,,"slov1268",,,
+"SX01","society",,,"cuba1237",22,-79.5,"approximate coordinates; Glottolog places this variety elsewhere"
+"SV02","society",,,"domi1242",18.8,-70.2,"national culture file treated like Cubans; approximate coordinates"
+"SY01","society",,,"jama1262",,,"eHRAF gives English as the official language and Jamaican Creole as commonly spoken; coded to Jamaican Creole"
+"SU01","society",,,"puer1238",18.2,-66.5,"approximate coordinates; Glottolog places this variety elsewhere"
+"NU46","cluster",,,,,,"several Nahuatl varieties"
+"NV03","region",,,,,,"archaeological file"
+"NV11","society",,,"tzot1259",,,
+"NV01","region",,,,,,"regional file"
+"MJ04","cluster",,,,,,"several Bedouin groups"
+"MA01","region",,,,,,"country file"
+"MH01","region",,,,,,"country file"
+"MF01","society",,,"hebr1245",,,"eHRAF's collection concentrates on the Jewish inhabitants, with Israeli Arabs under Palestinians (M013); coded to Modern Hebrew"
+"MA12","society",,,"nort2645",,,"eHRAF profile: Northern and Southern Luri; Northern Luri used for the Luristan core; EA Ea8 Bakhtiari is separate"
+"M004","region",,,,,,"historical regional file"
+"M013","society",,,"sout3123",31.9,35.2,"approximate coordinates; Glottolog places this variety elsewhere"
+"MH10","society",,,"nort2641",,,"Yazidis mostly speak Kurmanji"
+"ND09","society","B352",,,,,"not in the EA; linked to Binford's Hare (B352)"
+"NG08","society",,,"swam1239",,,"Smith's Western Woods Cree are the western Swampy, Rocky and Bush Cree; coded to Swampy Cree, the language of the file's one community study, Mason on the Oxford House band; the Rocky Cree speak Woods Cree (wood1236)"
+"NM04","region",,,,,,"regional file"
+"NM08","cluster",,,,,,"several Iroquoian peoples"
+"NP07","society","Nf15",,,,,
+"NP09","society","Nf4",,,,,"the EA calls Nf4 Miami; D-PLACE renames it Myaamia"
+"NP11","society",,,"mesk1242",,,"Sauk; Glottolog files Sauk under Meskwaki"
+"NN17","society","Nf13",,,,,
+"NE05","society","Nb23",,,,,
+"NS17","society","Nc9",,,,,
+"NR21","society","Nb20",,,,,"eHRAF marks as EA but D-PLACE has no HRAF link"
+"NE15","society","Nb7",,,,,
+"NQ22","society",,,"osag1243",,,
+"NP04","region",,,,,,"regional file"
+"NF12","society",,,"ston1242",,,
+"NK04","diaspora",,,"afri1276",,,
+"NM06","diaspora",,,"amis1245",,,
+"NK09","diaspora",,,,,,"mixed Arabic varieties"
+"NC05","diaspora",,,,,,"mixed Arabic varieties"
+"N018","diaspora",,,"basq1248",,,
+"NO12","diaspora",,,"caju1238",,,
+"N007","diaspora",,,"mexi1248",,,
+"NK06","diaspora",,,,,,"mixed Chinese varieties"
+"NC04","diaspora",,,,,,"mixed Chinese varieties"
+"NK08","diaspora",,,"cuba1237",,,
+"NK14","diaspora",,,,,,"Dinka variety not stated"
+"NN23","diaspora",,,"gull1241",,,
+"NK07","diaspora",,,"hait1244",,,
+"N010","diaspora",,,"ital1282",,,
+"NC06","diaspora",,,"ital1282",,,
+"N019","diaspora",,,"kore1280",,,
+"N016","diaspora",,,,,,"Western or Eastern Armenian"
+"N011","diaspora",,,"east2295",,,
+"N009","diaspora",,,,,,"Hmong Daw and Hmong Njua"
+"NK10","diaspora",,,"nuer1246",,,
+"NK05","diaspora",,,"puer1238",,,
+"N017","diaspora",,,"serb1264",,,
+"NT43","society","Nh5",,,,,"D-PLACE gives Nh5 the HRAF code NT15"
+"NT25","society","Nh15",,,,,"eHRAF marks as EA but D-PLACE has no HRAF link"
+"NT24","diaspora",,,"stan1293",,,"religious group rather than diaspora; English is not a meaningful tree tip"
+"OI05","region",,,,,,"regional file"
+"OL04","region",,,,,,"island file; several languages"
+"OL05","region",,,,,,"island file; several languages"
+"OO12","region",,"Ih2",,,,"island file; several languages; HRAF EA table lists Ih02 Seniang for one Malekula group"
+"OL01","region",,,,,,"regional file"
+"OJ01","region",,,,,,"regional file"
+"OL07","region",,,,,,"regional file; several languages"
+"OQ01","region",,,,,,"country file"
+"OQ10","region",,,,,,"island file"
+"OQ09","region",,,,,,"regional file"
+"SC05","society",,,"acha1250",,,
+"SS05","society",,,"arut1244",,,"Glottolog lists Auake among the names of Arutani"
+"SP06","society","Si9",,,,,"the EA calls Si9 Aueto; D-PLACE renames it Aweti"
+"SQ27","society",,,"bare1276",,,"Glottolog lists Barauna as a name for Baré"
+"SS13","society",,,"bari1297",,,"EA Sb3 Barí (Motilon) not linked: D-PLACE notes its focus is the Iroka, a Yukpa group"
+"SD18","society",,,"nort2973",,,"Glottolog lists Canelos Quichua among the names of Northern Pastaza Quichua"
+"SR07","cluster",,,,,,"several Cariban peoples"
+"SC14","society","Sc4",,,,,
+"SS20","society","Sc16",,,,,"Glottolog lists Makiritare among the names of Ye'kwana, the language of EA Sc16 Yekuana"
+"SP01","region",,,,,,"regional file"
+"SR14","society","Sc18",,,,,
+"SF18","society",,,"otuk1240",,,
+"SS21","society","Sc13",,,,,
+"SC18","society",,,"puin1248",,,
+"SS15","society",,,"sali1298",,,
+"SE26","society","Se9",,,,,"the EA calls Se9 Conibo; D-PLACE renames it Shipibo-Conibo"
+"SS04","region",,,,,,"regional file"
+"SP18","society",,,"waur1244",,,
+"SS22","society","Sc7",,,,,
+"SP25","society",,,"yaru1255",,,
+"SD16","society",,,"imba1240",,,"Glottolog lists Otavalo Quichua among the names of Imbabura Highland Quichua"
+"SE24","cluster",,,,,,"Quechua varieties"
+"SD15","society",,,"cald1236",,,"eHRAF profile: Quichua of Quito canton, Pichincha; Calderón (Pichincha) Highland Quichua used"
+"SD17","society",,,"loja1235",,,"Glottolog lists Saraguro Quichua among the names of Loja Highland Quichua"
+"SO11","society",,,"braz1246",-12.5,-41.7,"EA Cf4 Brazilians is located at São Paulo so not linked; approximate coordinates; Glottolog places this variety elsewhere"
+"SP21","society",,,"suya1243",,,
+"SF01","region",,,,,,"country file"
+"SF02","region",,,,,,"country file"
+"SD02","region",,,,,,"country file"
+"SC11","society","Sf6",,,,,"the EA calls Sf6 Chibcha; D-PLACE renames it Muisca"
+"SK16","society",,,"ayor1240",,,
+"SK04","region",,,,,,"regional file"
+"SH02","society","Sg5",,,,,"D-PLACE gives Kawésqar as another name for Sg5 Alacaluf"
+"SM05","society","Sh2",,,,,"D-PLACE gives Sh2 the HRAF code SK07"
+"SI13","society",,,"tono1235",,,
+"SI14","society",,,"vile1241",,,
+"WFJ2","diaspora",,,"nuer1246",,,
+"AM04","society",,,,,,"SCCS75 is Angkor-period Khmer (focal year 1292); EA Ej5 is the modern society"
+"RU04","cluster",,,,,,"covers Nenets, Enets, Nganasan, Selkup and Kamas; SCCS53 and EA Ec4 belong to RU41 Nenets"
+"OR20","society","If9",,,,,"HRAF EA table gives If09; D-PLACE has no HRAF code on If9"
+"ON26","society","Ig3",,,,,"HRAF EA table gives Ig03; D-PLACE links Ig3 to the old code ON06"
+"AU05","society","Ea3",,,,,"EA Ea3 matches the Carneiro Hazara record on name, location and language; not in HRAF EA table"
+"OR21","society",,"If16",,,,"HRAF EA table also lists If16 Lamotrek"
+"ND12","society",,"Na27",,,,"HRAF EA table also lists Na27 Tahltan"
+"NR26","society",,"Nb17",,,,"HRAF EA table also lists Nb17 Puyallup"
+"NU79","society",,"Ni6",,,,"HRAF EA table also lists Ni06 Pima"
+"OU08","society",,"Ii1",,,,"HRAF EA table also lists Ii01 Samoans; SCCS106 is Upolu (1829)"
+"MD04","society",,,,,,"D-PLACE note: HRAF summary suggests Najdi Arabic (najd1235) rather than Eastern Egyptian Bedawi Arabic"
+"EX08","society",,,,,,"HRAF EA table pairs EX08 with Ce04 French Basques; SCCS50 and its EA sibling Ce8 are Spanish Basques"
+"OR15","society",,,,,,"focal year: D-PLACE 1947, HRAF SCCS table 1873"
+"OR06","society",,,,,,"HRAF SCCS table gives no date; D-PLACE uses Banaban, a Gilbertese dialect, for Makin"
+"MT09","society","Cd20",,,,,"EA Cd20 Sanusi (Cyrenaican Bedouin, Libya, Libyan Arabic) used; HRAF EA table also lists Cd18 Saadi, which D-PLACE places in Egypt with Saidi Arabic"
+"SF05","society",,,,-16,-69,"D-PLACE SCCS172 coordinate (65.75 W) is in the Bolivian lowlands, not at Chucuito on Lake Titicaca; EA Sf2 coordinate used"
+"AE09",,,,,,,"D-PLACE codes Tu to Monguoric (tuuu1240), which Glottolog 5.4 treats as a family of two languages, Mongghul and Mangghuer"
+"AE15",,,,,,,"HRAF EA table gives Ed15; D-PLACE splits it into Ed15a Miyakans and Ed15b Kiangsu"
+"EF06",,,,,,,"Glottolog treats Bosnian, Croatian and Serbian as dialects of one language (sout1528), which EF04, EF06 and EF09 share"

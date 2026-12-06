@@ -1,0 +1,466 @@
+"region","subregion","culture","owc","subsistence","samples","docs","paragraphs"
+"Africa","Central Africa","Azande","FO07","Horticulturalists","EA, PSF, SCCS",47,7567
+"Africa","Central Africa","Barundi","FO58","Horticulturalists","EA",7,1956
+"Africa","Central Africa","Bira","FO11","Not Assigned","",1,11
+"Africa","Central Africa","Democratic Republic of the Congo, Rwanda, and Burundi","FO01","Not Assigned","",4,391
+"Africa","Central Africa","Masa","FI21","Agro-pastoralists","",8,97
+"Africa","Central Africa","Mbuti","FO04","Hunter-gatherers","EA, PSF, SCCS",7,3112
+"Africa","Central Africa","Momvu","FO31","Not Assigned","",1,3
+"Africa","Central Africa","Mongo","FO32","Horticulturalists","EA, SCCS",6,2388
+"Africa","Central Africa","Rwandans","FO57","Agro-pastoralists","",16,4493
+"Africa","Central Africa","Suku","FO46","Horticulturalists","EA, SCCS",10,652
+"Africa","Central Africa","Teda","MS22","Agro-pastoralists","EA, SCCS",6,2193
+"Africa","Eastern Africa","Afar","MN04","Not Assigned","",2,11
+"Africa","Eastern Africa","Amhara","MP05","Intensive Agriculturalists","EA, PSF, SCCS",16,5246
+"Africa","Eastern Africa","Bagisu","FK13","Horticulturalists","EA, SRS",4,1301
+"Africa","Eastern Africa","Banyoro","FK11","Horticulturalists","EA, SRS",17,3034
+"Africa","Eastern Africa","Bena","FN31","Horticulturalists","EA, SRS",7,1124
+"Africa","Eastern Africa","Berti","MQ19","Horticulturalists","",6,1353
+"Africa","Eastern Africa","Bilen","MN06","Pastoralists","",4,399
+"Africa","Eastern Africa","Chagga","FN04","Intensive Agriculturalists","EA",9,6898
+"Africa","Eastern Africa","Dinka","FJ12","Not Assigned","",2,14
+"Africa","Eastern Africa","Foragers of Kenya and northern Tanzania","FL06","Not Assigned","",3,39
+"Africa","Eastern Africa","Fur","MQ08","Intensive Agriculturalists","",8,1339
+"Africa","Eastern Africa","Galla","FL07","Not Assigned","",1,1
+"Africa","Eastern Africa","Ganda","FK07","Intensive Agriculturalists","EA, PSF, SCCS, SRS",30,9305
+"Africa","Eastern Africa","Gikuyu","FL10","Intensive Agriculturalists","EA, SCCS",24,5155
+"Africa","Eastern Africa","Gusii","FL08","Horticulturalists","EA, SRS",33,4605
+"Africa","Eastern Africa","Hadza","FN11","Hunter-gatherers","EA, SCCS",19,2385
+"Africa","Eastern Africa","Kaffa","MP14","Intensive Agriculturalists","EA, SCCS",7,1192
+"Africa","Eastern Africa","Kalenjin","FL13","Not Assigned","",2,24
+"Africa","Eastern Africa","Kenya","FL01","Not Assigned","",2,46
+"Africa","Eastern Africa","Konso","MP17","Intensive Agriculturalists","EA, SCCS",10,1760
+"Africa","Eastern Africa","Luguru","FN32","Horticulturalists","EA, SCCS",14,1884
+"Africa","Eastern Africa","Luo","FL11","Intensive Agriculturalists","EA",24,3838
+"Africa","Eastern Africa","Maasai","FL12","Pastoralists","EA, PSF, SCCS",21,5404
+"Africa","Eastern Africa","Macha","MP18","Not Assigned","",1,1
+"Africa","Eastern Africa","Mao","MP19","Horticulturalists","EA, SCCS",5,332
+"Africa","Eastern Africa","Nuba","FJ21","Intensive Agriculturalists","EA, SCCS",4,2502
+"Africa","Eastern Africa","Nuer","FJ22","Agro-pastoralists","EA, SRS",42,6567
+"Africa","Eastern Africa","Nyakyusa and Ngonde","FN17","Intensive Agriculturalists","EA, SCCS",10,3611
+"Africa","Eastern Africa","Okiek","FL20","Hunter-gatherers","",17,1596
+"Africa","Eastern Africa","Shilluk","FJ23","Agro-pastoralists","EA, SCCS",23,1734
+"Africa","Eastern Africa","Somali","MO04","Pastoralists","EA, PSF, SCCS",34,5330
+"Africa","Eastern Africa","Somalia","MO01","Not Assigned","",3,11
+"Africa","Eastern Africa","Tatoga","FN26","Not Assigned","",2,10
+"Africa","Eastern Africa","Turkana","FL17","Pastoralists","EA",35,6271
+"Africa","Eastern Africa","Uganda","FK01","Not Assigned","",1,370
+"Africa","Northern Africa","Berbers of Morocco","MX03","Agro-pastoralists","EA, SCCS",12,2763
+"Africa","Northern Africa","Fellahin","MR13","Intensive Agriculturalists","EA, SCCS",9,2822
+"Africa","Northern Africa","Libyan Bedouin","MT09","Pastoralists","EA, PSF",15,5513
+"Africa","Northern Africa","Nubians","MR08","Horticulturalists","",18,3107
+"Africa","Northern Africa","Shluh","MW11","Intensive Agriculturalists","EA, PSF",7,3378
+"Africa","Northern Africa","Tuareg","MS25","Agro-pastoralists","EA, SCCS",10,2637
+"Africa","Southern Africa","Bemba","FQ05","Horticulturalists","EA, PSF, SCCS",11,3397
+"Africa","Southern Africa","Betsileo","FY11","Intensive Agriculturalists","",1,41
+"Africa","Southern Africa","Ila","FQ06","Horticulturalists","EA",13,2708
+"Africa","Southern Africa","Khoi","FX13","Other Subsistence Combinations","EA, SCCS",12,2120
+"Africa","Southern Africa","Lakeshore Tonga","FR07","Other Subsistence Combinations","EA, SRS",7,1099
+"Africa","Southern Africa","Lozi","FQ09","Other Subsistence Combinations","EA, PSF, SCCS",12,4464
+"Africa","Southern Africa","Ovambo","FX08","Agro-pastoralists","",15,4807
+"Africa","Southern Africa","Ovimbundu","FP13","Horticulturalists","EA, SCCS, SRS",13,5739
+"Africa","Southern Africa","San","FX10","Hunter-gatherers","EA, SCCS",81,17240
+"Africa","Southern Africa","Shona","FS05","Agro-pastoralists","EA",45,12308
+"Africa","Southern Africa","Tanala","FY08","Intensive Agriculturalists","EA, SCCS",2,959
+"Africa","Southern Africa","Tonga","FQ12","Horticulturalists","",14,4578
+"Africa","Southern Africa","Tsonga","FT06","Agro-pastoralists","SCCS",10,3109
+"Africa","Southern Africa","Zulu","FX20","Agro-pastoralists","EA",48,14403
+"Africa","Western Africa","Akan","FE12","Horticulturalists","EA, PSF, SCCS",54,17930
+"Africa","Western Africa","Bambara","FA08","Agro-pastoralists","EA, SCCS",11,4665
+"Africa","Western Africa","Banen","FH26","Intensive Agriculturalists","",5,258
+"Africa","Western Africa","Dogon","FA16","Intensive Agriculturalists","EA, PSF",33,13879
+"Africa","Western Africa","Fon","FA18","Horticulturalists","EA, SCCS",14,2768
+"Africa","Western Africa","Fulani","MS11","Pastoralists","",15,2206
+"Africa","Western Africa","Gbari","FF23","Not Assigned","",1,17
+"Africa","Western Africa","Hausa","MS12","Other Subsistence Combinations","EA, PSF, SCCS",22,9748
+"Africa","Western Africa","Igbo","FF26","Horticulturalists","EA, SCCS, SRS",39,21104
+"Africa","Western Africa","Kadara","FF34","Not Assigned","",1,14
+"Africa","Western Africa","Kanuri","MS14","Intensive Agriculturalists","EA, PSF",12,3822
+"Africa","Western Africa","Katab","FF38","Other Subsistence Combinations","EA",9,743
+"Africa","Western Africa","Kpelle","FD06","Horticulturalists","EA",20,6795
+"Africa","Western Africa","Mende","FC07","Horticulturalists","EA, SCCS",8,2168
+"Africa","Western Africa","Mossi","FA28","Intensive Agriculturalists","EA",11,3346
+"Africa","Western Africa","Nupe","FF52","Horticulturalists","EA",14,3153
+"Africa","Western Africa","Songhai","MS20","Intensive Agriculturalists","EA, SCCS",12,1252
+"Africa","Western Africa","Tallensi","FE11","Intensive Agriculturalists","EA, SCCS",12,3242
+"Africa","Western Africa","Tiv","FF57","Horticulturalists","EA, PSF, SCCS",27,9528
+"Africa","Western Africa","Wolof","MS30","Horticulturalists","EA, PSF, SCCS",45,6411
+"Africa","Western Africa","Yoruba","FF62","Horticulturalists","EA",32,4402
+"Asia","Caucasus","Abkhazians","RI03","Pastoralists","EA, SCCS",5,1502
+"Asia","Caucasus","Armenia","RJ01","Intensive Agriculturalists","SCCS",6,2518
+"Asia","Central Asia","Ghorbat","AU07","Commercial Economy","",1,22
+"Asia","Central Asia","Hazara","AU05","Intensive Agriculturalists","",1,41
+"Asia","Central Asia","Inner Mongolia","AH06","Agro-pastoralists","",16,6931
+"Asia","Central Asia","Karakalpak","RN02","Intensive Agriculturalists","",1,29
+"Asia","Central Asia","Kazakh","RQ02","Pastoralists","EA, SCCS",15,3410
+"Asia","Central Asia","Kyrgyz","RP02","Pastoralists","",1,47
+"Asia","Central Asia","Lepcha","AK05","Intensive Agriculturalists","EA, SCCS",15,4241
+"Asia","Central Asia","Mongolia","AH01","Pastoralists","EA, SCCS",22,9811
+"Asia","Central Asia","Pamir Peoples","RO03","Agro-pastoralists","",1,37
+"Asia","Central Asia","Pashtun","AU04","Intensive Agriculturalists","EA",22,5050
+"Asia","Central Asia","Sherpa","AK06","Agro-pastoralists","EA",20,9081
+"Asia","Central Asia","Tajiks","RO02","Not Assigned","",1,36
+"Asia","Central Asia","Tibetans","AJ01","Intensive Agriculturalists","EA",24,8846
+"Asia","Central Asia","Turkmens","RM02","Agro-pastoralists","",1,36
+"Asia","Central Asia","Uyghur","AI04","Other Subsistence Combinations","",12,2292
+"Asia","Central Asia","Uzbeks","RN05","Not Assigned","",1,45
+"Asia","Central Asia","Xinjiang Uygur Autonomous Region","AI01","Not Assigned","",7,2638
+"Asia","East Asia","Ainu","AB06","Hunter-gatherers","EA, SCCS",10,3644
+"Asia","East Asia","Atayal","AD08","Horticulturalists","SCCS",10,463
+"Asia","East Asia","China","AF01","Not Assigned","",2,14
+"Asia","East Asia","Han Chinese","AE15","Intensive Agriculturalists","SCCS",49,14413
+"Asia","East Asia","Korea","AA01","Intensive Agriculturalists","EA, PSF, SCCS",65,18023
+"Asia","East Asia","Manchu","AG04","Intensive Agriculturalists","EA, SCCS",31,6360
+"Asia","East Asia","Miao","AE05","Intensive Agriculturalists","",11,2587
+"Asia","East Asia","Monguor","AE09","Intensive Agriculturalists","EA",6,4156
+"Asia","East Asia","North Korea","AA05","Not Assigned","",1,1
+"Asia","East Asia","Okayama","AB43","Intensive Agriculturalists","SCCS",18,4111
+"Asia","East Asia","Okinawans","AC07","Intensive Agriculturalists","EA, SRS",23,7297
+"Asia","East Asia","People's Republic of China","AF18","Not Assigned","",1,2
+"Asia","East Asia","Taiwan (after 1945)","AD06","Not Assigned","",2,96
+"Asia","East Asia","Taiwan (up to 1945)","AD01","Not Assigned","",1,57
+"Asia","East Asia","Taiwan Hakka","AD07","Not Assigned","",1,135
+"Asia","East Asia","Taiwan Hokkien","AD05","Intensive Agriculturalists","PSF",72,16932
+"Asia","East Asia","Yi","AE04","Intensive Agriculturalists","EA, SCCS",10,1141
+"Asia","North Asia","Chukchee","RY02","Pastoralists","EA, PSF, SCCS",13,3649
+"Asia","North Asia","Evenks","RU05","Not Assigned","",1,3
+"Asia","North Asia","Historical Siberia","RR02","Not Assigned","",1,12
+"Asia","North Asia","Itelmen","RY03","Not Assigned","",1,17
+"Asia","North Asia","Koryaks","RY04","Primarily Hunter-gatherers","EA",8,2822
+"Asia","North Asia","Nenets","RU41","Primarily Hunter-gatherers","EA, SCCS",14,1905
+"Asia","North Asia","Nivkh","RX02","Primarily Hunter-gatherers","EA, SCCS",8,2807
+"Asia","North Asia","Samoyed","RU04","Primarily Hunter-gatherers","",16,2060
+"Asia","North Asia","Yakut","RV02","Other Subsistence Combinations","EA, PSF",18,3336
+"Asia","North Asia","Yukaghir","RV03","Primarily Hunter-gatherers","EA, SCCS",8,1583
+"Asia","South Asia","Andamans","AZ02","Hunter-gatherers","EA, PSF, SCCS",15,3741
+"Asia","South Asia","Badaga","AW50","Intensive Agriculturalists","",11,2660
+"Asia","South Asia","Baluchi","AT02","Pastoralists","",1,20
+"Asia","South Asia","Bengali","AW69","Intensive Agriculturalists","SRS",32,8978
+"Asia","South Asia","Bhil","AW25","Agro-pastoralists","EA",8,1474
+"Asia","South Asia","Burusho","AV07","Intensive Agriculturalists","EA, SCCS",9,2997
+"Asia","South Asia","Garo","AR05","Horticulturalists","EA, PSF, SCCS",35,4766
+"Asia","South Asia","Gond","AW32","Other Subsistence Combinations","EA, SCCS",8,6635
+"Asia","South Asia","Kashmiri","AV04","Commercial Economy","EA",14,4231
+"Asia","South Asia","Kerala","AW11","Intensive Agriculturalists","EA",36,7292
+"Asia","South Asia","Khasi","AR07","Agro-pastoralists","EA, PSF",23,2385
+"Asia","South Asia","Kol","AW37","Intensive Agriculturalists","EA",4,1186
+"Asia","South Asia","Mara","AR20","Horticulturalists","SCCS",3,1162
+"Asia","South Asia","Nicobarese","AZ07","Other Subsistence Combinations","EA, SCCS",11,1386
+"Asia","South Asia","Santal","AW42","Intensive Agriculturalists","EA, PSF, SCCS",11,7349
+"Asia","South Asia","Sinhalese","AX04","Intensive Agriculturalists","EA, PSF",11,5177
+"Asia","South Asia","Tamil","AW16","Intensive Agriculturalists","EA, SRS",49,16077
+"Asia","South Asia","Telugu","AW17","Intensive Agriculturalists","EA",4,1977
+"Asia","South Asia","Toda","AW60","Pastoralists","EA, SCCS",10,4306
+"Asia","South Asia","Uttar Pradesh","AW19","Intensive Agriculturalists","EA, SCCS",12,866
+"Asia","South Asia","Vedda","AX05","Hunter-gatherers","EA, SCCS",4,1770
+"Asia","South Asia","West Punjabi","AT03","Intensive Agriculturalists","",15,2586
+"Asia","Southeast Asia","Alorese","OF05","Horticulturalists","EA, SCCS",5,1980
+"Asia","Southeast Asia","Bahau","OC05","Not Assigned","",2,9
+"Asia","Southeast Asia","Balinese","OF07","Intensive Agriculturalists","EA, SCCS",26,3539
+"Asia","Southeast Asia","Burmans","AP04","Intensive Agriculturalists","EA, SCCS",16,4436
+"Asia","Southeast Asia","Cambodians","AM04","Intensive Agriculturalists","EA, SCCS",26,5055
+"Asia","Southeast Asia","Central Thai","AO07","Intensive Agriculturalists","PSF, SCCS",38,14851
+"Asia","Southeast Asia","Eastern Toraja","OG11","Horticulturalists","EA, PSF, SCCS",6,5487
+"Asia","Southeast Asia","Flores","OF09","Horticulturalists","",1,45
+"Asia","Southeast Asia","Iban","OC06","Horticulturalists","EA, PSF, SCCS",38,12701
+"Asia","Southeast Asia","Ifugao","OA19","Intensive Agriculturalists","EA, PSF, SCCS",30,9784
+"Asia","Southeast Asia","Javanese","OE05","Intensive Agriculturalists","EA, SCCS",40,14551
+"Asia","Southeast Asia","Kachin","AP06","Horticulturalists","EA",9,2404
+"Asia","Southeast Asia","Karen","AP07","Other Subsistence Combinations","EA",11,2942
+"Asia","Southeast Asia","Loinang","OG05","Not Assigned","",1,4
+"Asia","Southeast Asia","Makassar","OG06","Not Assigned","EA",1,38
+"Asia","Southeast Asia","Malays","AN05","Intensive Agriculturalists","EA, SCCS",22,6852
+"Asia","Southeast Asia","Mentawaians","OD09","Horticulturalists","EA, SRS",15,1112
+"Asia","Southeast Asia","Mori-Laki","OG07","Not Assigned","",1,7
+"Asia","Southeast Asia","Punan","OC10","Not Assigned","",1,1
+"Asia","Southeast Asia","Rhade","AM35","Intensive Agriculturalists","EA, SCCS",4,418
+"Asia","Southeast Asia","Rmeet","AM28","Horticulturalists","EA, SCCS",8,1413
+"Asia","Southeast Asia","Rungus Dusun","OC13","Horticulturalists","SRS",15,2575
+"Asia","Southeast Asia","Sama-Bajau","OA08","Primarily Hunter-gatherers","EA, SCCS",14,3492
+"Asia","Southeast Asia","Semai","AN06","Horticulturalists","EA",23,6130
+"Asia","Southeast Asia","Semang","AN07","Hunter-gatherers","EA, SCCS",6,3087
+"Asia","Southeast Asia","Southern Toraja","OG13","Intensive Agriculturalists","",7,2779
+"Asia","Southeast Asia","Tobelo","OH18","Horticulturalists","",11,1434
+"Asia","Southeast Asia","Vietnamese","AM11","Intensive Agriculturalists","EA, SCCS",84,22819
+"Asia","Southeast Asia","Western Toraja","OG12","Not Assigned","",2,50
+"Europe","British Isles","British (1485-1603)","ES14","Agro-pastoralists","",5,3681
+"Europe","British Isles","British (1714-1815)","ES03","Intensive Agriculturalists","",8,6266
+"Europe","British Isles","Highland Scots","ES10","Other Subsistence Combinations","PSF",26,9218
+"Europe","British Isles","Rural Irish","ER06","Agro-pastoralists","EA, SCCS",33,6218
+"Europe","Central Europe","Historical Poland","EA02","Not Assigned","",1,11
+"Europe","Eastern Europe","Estonians","RG04","Not Assigned","",1,8
+"Europe","Eastern Europe","Historical Russia","RA02","Not Assigned","",1,6
+"Europe","Eastern Europe","Letts","RB04","Not Assigned","",1,23
+"Europe","Eastern Europe","Lithuanians","RB05","Not Assigned","",1,1
+"Europe","Eastern Europe","Russians","RF10","Commercial Economy","EA, SCCS",38,12918
+"Europe","Scandinavia","Early Icelanders","EQ02","Other Subsistence Combinations","EA",24,1909
+"Europe","Scandinavia","Historical Denmark","EM02","Not Assigned","",1,1
+"Europe","Scandinavia","Historical Finland","EO02","Not Assigned","",2,78
+"Europe","Scandinavia","Historical Sweden","EN02","Not Assigned","",1,63
+"Europe","Scandinavia","Icelanders","EQ01","Other Subsistence Combinations","SRS",23,2080
+"Europe","Scandinavia","Saami","EP04","Pastoralists","EA, PSF, SCCS",24,13854
+"Europe","Southeastern Europe","Albanians","EG01","Intensive Agriculturalists","EA, SCCS",13,1912
+"Europe","Southeastern Europe","Bosnian Muslims","EF09","Commercial Economy","",10,2879
+"Europe","Southeastern Europe","Croats","EF04","Commercial Economy","",6,2038
+"Europe","Southeastern Europe","Former Yugoslavia","EF01","Not Assigned","",1,1
+"Europe","Southeastern Europe","Greeks","EH01","Intensive Agriculturalists","EA, SRS",96,12705
+"Europe","Southeastern Europe","Montenegrins","EF05","Agro-pastoralists","",5,1993
+"Europe","Southeastern Europe","Serbs","EF06","Intensive Agriculturalists","EA, PSF",39,12012
+"Europe","Southeastern Europe","Slovenes","EF07","Intensive Agriculturalists","",4,1353
+"Europe","Southern Europe","Basques","EX08","Agro-pastoralists","SCCS",18,9640
+"Europe","Southern Europe","Imperial Romans","EI09","Intensive Agriculturalists","EA, SCCS",16,7151
+"Middle America and the Caribbean","Caribbean","Cubans","SX01","Not Assigned","",1,43
+"Middle America and the Caribbean","Caribbean","Dominican Republic","SV02","Not Assigned","",1,54
+"Middle America and the Caribbean","Caribbean","Haitians","SV03","Commercial Economy","EA, SCCS",12,4799
+"Middle America and the Caribbean","Caribbean","Jamaicans","SY01","Commercial Economy","",14,5341
+"Middle America and the Caribbean","Caribbean","Kalinago","ST13","Primarily Hunter-gatherers","EA, SCCS",17,1879
+"Middle America and the Caribbean","Caribbean","Puerto Ricans (Island)","SU01","Commercial Economy","",21,9062
+"Middle America and the Caribbean","Central America","Garifuna","SA12","Horticulturalists","EA",23,8143
+"Middle America and the Caribbean","Central America","Kuna","SB05","Horticulturalists","EA, PSF, SCCS",28,10329
+"Middle America and the Caribbean","Central America","Miskito","SA15","Primarily Hunter-gatherers","EA, SCCS",10,2214
+"Middle America and the Caribbean","Central America","Talamancans","SA19","Other Subsistence Combinations","EA, SCCS",8,1040
+"Middle America and the Caribbean","Central Mexico","Aztecs","NU07","Intensive Agriculturalists","EA, SCCS",28,12684
+"Middle America and the Caribbean","Central Mexico","Nahua","NU46","Other Subsistence Combinations","",5,3294
+"Middle America and the Caribbean","Central Mexico","Popoluca","NU30","Horticulturalists","EA, SCCS",4,737
+"Middle America and the Caribbean","Central Mexico","Tarascans","NU34","Intensive Agriculturalists","",16,4803
+"Middle America and the Caribbean","Central Mexico","Zapotec","NU44","Horticulturalists","EA",24,10466
+"Middle America and the Caribbean","Maya Area","Mam Maya","NW08","Horticulturalists","EA",8,2525
+"Middle America and the Caribbean","Maya Area","Maya (Yucatán Peninsula)","NV10","Horticulturalists","SRS",17,8321
+"Middle America and the Caribbean","Maya Area","Prehistoric Yucatan","NV03","Not Assigned","",1,4
+"Middle America and the Caribbean","Maya Area","Quiché Maya","NW10","Intensive Agriculturalists","",9,2658
+"Middle America and the Caribbean","Maya Area","Tzeltal","NV09","Horticulturalists","EA, PSF",12,3085
+"Middle America and the Caribbean","Maya Area","Tzotzil","NV11","Not Assigned","",1,1
+"Middle America and the Caribbean","Maya Area","Yucatan","NV01","Not Assigned","",2,14
+"Middle America and the Caribbean","Northern Mexico","Huichol","NU19","Other Subsistence Combinations","EA, SCCS",25,5030
+"Middle America and the Caribbean","Northern Mexico","Seri","NU31","Hunter-gatherers","EA",16,4117
+"Middle America and the Caribbean","Northern Mexico","Tarahumara","NU33","Agro-pastoralists","EA, PSF",12,6299
+"Middle East","Middle East","Babylonians","MH07","Intensive Agriculturalists","EA, SCCS",14,3166
+"Middle East","Middle East","Basseri","MA10","Pastoralists","EA, SCCS",3,511
+"Middle East","Middle East","Bedouin","MJ04","Pastoralists","",6,2479
+"Middle East","Middle East","Iran","MA01","Intensive Agriculturalists","",65,15030
+"Middle East","Middle East","Iraq","MH01","Not Assigned","",1,2
+"Middle East","Middle East","Israelis","MF01","Commercial Economy","",20,10894
+"Middle East","Middle East","Israelites","MF07","Intensive Agriculturalists","",18,5578
+"Middle East","Middle East","Jordan","MG01","Not Assigned","",1,2
+"Middle East","Middle East","Kurds","MA11","Pastoralists","EA, PSF, SCCS",13,3223
+"Middle East","Middle East","Lur","MA12","Agro-pastoralists","",8,4032
+"Middle East","Middle East","Middle East--Graeco-Roman Period","M004","Not Assigned","",2,10
+"Middle East","Middle East","Palestinians","M013","Commercial Economy","",40,15747
+"Middle East","Middle East","Rwala Bedouin","MD04","Pastoralists","EA, SCCS",4,2772
+"Middle East","Middle East","Turks","MB01","Commercial Economy","EA, SCCS",30,6345
+"Middle East","Middle East","Yazidis","MH10","Not Assigned","",1,9
+"Middle East","Middle East","Yemenis","ML01","Not Assigned","",1,27
+"North America","Arctic and Subarctic","Aleut","NA06","Hunter-gatherers","EA, SCCS",62,5765
+"North America","Arctic and Subarctic","Alutiiq","NA10","Hunter-gatherers","EA, SRS",35,6870
+"North America","Arctic and Subarctic","Chipewyans","ND07","Hunter-gatherers","EA",58,10034
+"North America","Arctic and Subarctic","Copper Inuit","ND08","Hunter-gatherers","EA, PSF, SCCS",38,9520
+"North America","Arctic and Subarctic","Eyak","NA07","Hunter-gatherers","EA, SCCS",4,1228
+"North America","Arctic and Subarctic","Hare","ND09","Hunter-gatherers","",11,2910
+"North America","Arctic and Subarctic","Ingalik","NA08","Hunter-gatherers","EA, SCCS",9,5155
+"North America","Arctic and Subarctic","Innu","NH06","Hunter-gatherers","EA, SCCS",26,5251
+"North America","Arctic and Subarctic","Kaska","ND12","Hunter-gatherers","EA, SCCS",6,2176
+"North America","Arctic and Subarctic","Ojibwa","NG06","Hunter-gatherers","EA, PSF, SCCS",75,28496
+"North America","Arctic and Subarctic","Slavey","ND14","Hunter-gatherers","EA, SCCS",10,1573
+"North America","Arctic and Subarctic","Western Woods Cree","NG08","Hunter-gatherers","",8,628
+"North America","Eastern Woodlands","Cherokee","NN08","Other Subsistence Combinations","EA",53,14931
+"North America","Eastern Woodlands","Creek","NN11","Primarily Hunter-gatherers","EA, SCCS",6,2040
+"North America","Eastern Woodlands","Delaware","NM07","Primarily Hunter-gatherers","EA",23,5081
+"North America","Eastern Woodlands","Eastern Woodland Native Americans","NM04","Not Assigned","",2,5
+"North America","Eastern Woodlands","Fox","NP05","Other Subsistence Combinations","EA",48,4780
+"North America","Eastern Woodlands","Huron/Wendat","NG05","Other Subsistence Combinations","EA, SCCS",20,4224
+"North America","Eastern Woodlands","Iroquoians","NM08","Not Assigned","",1,23
+"North America","Eastern Woodlands","Iroquois","NM09","Horticulturalists","EA, PSF",54,16475
+"North America","Eastern Woodlands","Kickapoo","NP07","Not Assigned","",1,1
+"North America","Eastern Woodlands","Mi'kmaq","NJ05","Hunter-gatherers","EA, SCCS",11,3302
+"North America","Eastern Woodlands","Miami","NP09","Not Assigned","",1,6
+"North America","Eastern Woodlands","Natchez","NO08","Other Subsistence Combinations","EA, SCCS",9,1559
+"North America","Eastern Woodlands","Sac","NP11","Not Assigned","",1,16
+"North America","Eastern Woodlands","Seminole","NN16","Horticulturalists","EA",40,10405
+"North America","Eastern Woodlands","Shawnee","NN17","Not Assigned","",1,2
+"North America","Eastern Woodlands","Winnebago/Ho-Chunk","NP12","Primarily Hunter-gatherers","EA",8,2022
+"North America","Northwest Coast and California","Chinookans of the Lower Columbia River","NR06","Hunter-gatherers","EA, SRS",11,3450
+"North America","Northwest Coast and California","Haida","NE09","Hunter-gatherers","EA, SCCS",14,4463
+"North America","Northwest Coast and California","Heiltsuk","NE05","Not Assigned","",1,1
+"North America","Northwest Coast and California","Modoc","NS17","Not Assigned","",1,56
+"North America","Northwest Coast and California","Nuu-chah-nulth","NE11","Hunter-gatherers","EA",17,4053
+"North America","Northwest Coast and California","Nuxalk","NE06","Hunter-gatherers","EA, SCCS",11,4328
+"North America","Northwest Coast and California","Pomo","NS18","Hunter-gatherers","EA, SCCS, SRS",31,7231
+"North America","Northwest Coast and California","Quinault","NR17","Hunter-gatherers","SRS",9,2681
+"North America","Northwest Coast and California","Southern Coast Salish","NR26","Hunter-gatherers","",15,3835
+"North America","Northwest Coast and California","Tillamook","NR21","Hunter-gatherers","EA",7,1584
+"North America","Northwest Coast and California","Tlingit","NA12","Hunter-gatherers","EA, PSF",29,18802
+"North America","Northwest Coast and California","Tsimshian","NE15","Not Assigned","",1,7
+"North America","Northwest Coast and California","Tubatulabal","NS22","Hunter-gatherers","EA",5,753
+"North America","Northwest Coast and California","Yokuts","NS29","Hunter-gatherers","EA, SCCS, SRS",24,5805
+"North America","Northwest Coast and California","Yuki","NS30","Hunter-gatherers","EA, SRS",19,3044
+"North America","Northwest Coast and California","Yurok","NS31","Hunter-gatherers","EA, SCCS",13,2664
+"North America","Plains and Plateau","Arapaho","NQ06","Hunter-gatherers","EA",22,6938
+"North America","Plains and Plateau","Assiniboine","NF04","Hunter-gatherers","EA, SRS",21,4847
+"North America","Plains and Plateau","Blackfoot","NF06","Hunter-gatherers","EA, PSF",44,16978
+"North America","Plains and Plateau","Comanche","NO06","Hunter-gatherers","EA, SCCS",20,7661
+"North America","Plains and Plateau","Crow","NQ10","Hunter-gatherers","EA",25,4552
+"North America","Plains and Plateau","Gros Ventre","NQ13","Hunter-gatherers","EA, SCCS",8,3618
+"North America","Plains and Plateau","Hidatsa","NQ14","Intensive Agriculturalists","EA, SCCS",11,3060
+"North America","Plains and Plateau","Klamath","NR10","Hunter-gatherers","EA, PSF, SCCS",12,3931
+"North America","Plains and Plateau","Kutenai","NF08","Hunter-gatherers","EA, SCCS",13,1641
+"North America","Plains and Plateau","Omaha","NQ21","Primarily Hunter-gatherers","EA, SCCS",8,3467
+"North America","Plains and Plateau","Osage","NQ22","Primarily Hunter-gatherers","",12,2022
+"North America","Plains and Plateau","Pawnee","NQ18","Other Subsistence Combinations","EA, PSF, SCCS",23,9838
+"North America","Plains and Plateau","Prairie Native Americans","NP04","Not Assigned","",1,5
+"North America","Plains and Plateau","Stoney","NF12","Hunter-gatherers","",9,1550
+"North America","Regional, Ethnic and Diaspora Cultures","African Americans","NK04","Commercial Economy","",26,14819
+"North America","Regional, Ethnic and Diaspora Cultures","Amish","NM06","Intensive Agriculturalists","",31,8072
+"North America","Regional, Ethnic and Diaspora Cultures","Arab Americans","NK09","Commercial Economy","",32,5035
+"North America","Regional, Ethnic and Diaspora Cultures","Arab Canadians","NC05","Commercial Economy","",6,1914
+"North America","Regional, Ethnic and Diaspora Cultures","Basque Americans","N018","Pastoralists","",10,3723
+"North America","Regional, Ethnic and Diaspora Cultures","Cajuns","NO12","Other Subsistence Combinations","",19,7978
+"North America","Regional, Ethnic and Diaspora Cultures","Chicanos","N007","Commercial Economy","",58,22449
+"North America","Regional, Ethnic and Diaspora Cultures","Chinese Americans","NK06","Commercial Economy","",16,11425
+"North America","Regional, Ethnic and Diaspora Cultures","Chinese Canadians","NC04","Commercial Economy","",7,3729
+"North America","Regional, Ethnic and Diaspora Cultures","Cuban Americans","NK08","Commercial Economy","",23,4116
+"North America","Regional, Ethnic and Diaspora Cultures","Dinka in the United States","NK14","Not Assigned","",3,99
+"North America","Regional, Ethnic and Diaspora Cultures","Gullah Geechee","NN23","Commercial Economy","",15,5495
+"North America","Regional, Ethnic and Diaspora Cultures","Haitian Americans","NK07","Commercial Economy","",12,2499
+"North America","Regional, Ethnic and Diaspora Cultures","Italian Americans","N010","Commercial Economy","",66,19276
+"North America","Regional, Ethnic and Diaspora Cultures","Italian Canadians","NC06","Commercial Economy","",23,4305
+"North America","Regional, Ethnic and Diaspora Cultures","Korean Americans","N019","Commercial Economy","",18,5844
+"North America","Regional, Ethnic and Diaspora Cultures","North American Armenians","N016","Commercial Economy","",10,4250
+"North America","Regional, Ethnic and Diaspora Cultures","North American Hasidic Jews","N011","Commercial Economy","",35,8928
+"North America","Regional, Ethnic and Diaspora Cultures","North American Hmong","N009","Commercial Economy","",34,10098
+"North America","Regional, Ethnic and Diaspora Cultures","Nuer in the United States","NK10","Commercial Economy","",13,2170
+"North America","Regional, Ethnic and Diaspora Cultures","Puerto Ricans (Mainland)","NK05","Commercial Economy","",50,14087
+"North America","Regional, Ethnic and Diaspora Cultures","Serbian Americans","N017","Commercial Economy","",11,2037
+"North America","Southwest and Basin","Chiricahua Apache","NT08","Hunter-gatherers","EA, SCCS",6,2682
+"North America","Southwest and Basin","Havasupai","NT14","Other Subsistence Combinations","EA, SCCS",12,2423
+"North America","Southwest and Basin","Hopi","NT09","Intensive Agriculturalists","EA, PSF",65,28910
+"North America","Southwest and Basin","Jicarilla Apache","NT26","Primarily Hunter-gatherers","EA",26,4351
+"North America","Southwest and Basin","Maricopa","NT43","Primarily Hunter-gatherers","",7,1315
+"North America","Southwest and Basin","Mescalero Apache","NT25","Hunter-gatherers","EA",28,6436
+"North America","Southwest and Basin","Mormons","NT24","Commercial Economy","",63,13086
+"North America","Southwest and Basin","Navajo","NT13","Agro-pastoralists","EA",250,57373
+"North America","Southwest and Basin","Northern Paiute","NR13","Hunter-gatherers","EA, SCCS",13,2118
+"North America","Southwest and Basin","O'odham","NU79","Other Subsistence Combinations","SCCS",17,5055
+"North America","Southwest and Basin","Tewa Pueblos","NT18","Intensive Agriculturalists","EA",17,2851
+"North America","Southwest and Basin","Ute","NT19","Hunter-gatherers","EA",25,6351
+"North America","Southwest and Basin","Western Apache","NT21","Primarily Hunter-gatherers","EA",49,14363
+"North America","Southwest and Basin","Zia Pueblo","NT38","Intensive Agriculturalists","EA, SRS",9,2362
+"North America","Southwest and Basin","Zuni","NT23","Intensive Agriculturalists","EA, SCCS",33,9478
+"Oceania","Australia","Aranda","OI08","Hunter-gatherers","EA, PSF, SCCS",47,4938
+"Oceania","Australia","Australian Aborigines","OI05","Not Assigned","",1,3
+"Oceania","Australia","Tiwi","OI20","Hunter-gatherers","EA, SCCS",12,2452
+"Oceania","Melanesia","D'Entrecasteaux","OL04","Not Assigned","",1,40
+"Oceania","Melanesia","Kanak","OP04","Intensive Agriculturalists","EA, SCCS",9,2411
+"Oceania","Melanesia","Kapauku","OJ29","Intensive Agriculturalists","EA, PSF, SCCS",10,2901
+"Oceania","Melanesia","Kimam","OJ82","Intensive Agriculturalists","EA, SCCS",3,839
+"Oceania","Melanesia","Kwoma","OJ13","Other Subsistence Combinations","EA, SCCS",6,1844
+"Oceania","Melanesia","Lesu","OM24","Other Subsistence Combinations","EA, SCCS",8,1021
+"Oceania","Melanesia","Louisiades","OL05","Not Assigned","",1,2
+"Oceania","Melanesia","Malekula","OO12","Horticulturalists","SRS",10,4035
+"Oceania","Melanesia","Manus","OM06","Hunter-gatherers","EA, SCCS",15,5408
+"Oceania","Melanesia","Massim","OL01","Not Assigned","",3,49
+"Oceania","Melanesia","New Guinea","OJ01","Not Assigned","",1,4
+"Oceania","Melanesia","Northeastern Massim","OL07","Other Subsistence Combinations","",13,2490
+"Oceania","Melanesia","Orokaiva","OJ23","Other Subsistence Combinations","EA, SCCS",32,6325
+"Oceania","Melanesia","Sa","OO17","Horticulturalists","EA, SCCS",4,397
+"Oceania","Melanesia","Santa Cruz Islanders","ON13","Horticulturalists","EA",13,1354
+"Oceania","Melanesia","Siwai","ON19","Agro-pastoralists","EA, SCCS",8,3635
+"Oceania","Melanesia","Tinputz","ON26","Other Subsistence Combinations","",4,1876
+"Oceania","Melanesia","Trobriands","OL06","Other Subsistence Combinations","EA, PSF, SCCS",57,14724
+"Oceania","Melanesia","Wogeo","OJ27","Other Subsistence Combinations","EA",19,1988
+"Oceania","Micronesia","Belau","OR15","Other Subsistence Combinations","EA, SCCS",27,6911
+"Oceania","Micronesia","Chuuk","OR19","Other Subsistence Combinations","EA, PSF, SCCS",31,8065
+"Oceania","Micronesia","Kiribati","OR06","Primarily Hunter-gatherers","EA, SCCS",29,3284
+"Oceania","Micronesia","Marshallese","OR11","Other Subsistence Combinations","EA, SCCS",16,3767
+"Oceania","Micronesia","Ulithi","OR20","Other Subsistence Combinations","EA",3,2686
+"Oceania","Micronesia","Woleai Region","OR21","Other Subsistence Combinations","EA",25,5928
+"Oceania","Micronesia","Yapese","OR22","Other Subsistence Combinations","EA, SCCS",28,6335
+"Oceania","Polynesia","Bau Fijians","OQ12","Primarily Hunter-gatherers","EA, SCCS",8,2634
+"Oceania","Polynesia","Fiji","OQ01","Not Assigned","",1,5
+"Oceania","Polynesia","Hawaiians","OV05","Other Subsistence Combinations","EA",28,14506
+"Oceania","Polynesia","Lau Fijians","OQ06","Other Subsistence Combinations","EA, PSF",13,3750
+"Oceania","Polynesia","Maori","OZ04","Primarily Hunter-gatherers","EA, SCCS",12,7019
+"Oceania","Polynesia","Marquesas","OX06","Other Subsistence Combinations","EA, SCCS",8,3301
+"Oceania","Polynesia","Rapa Nui","OY02","Horticulturalists","EA",22,2985
+"Oceania","Polynesia","Samoans","OU08","Horticulturalists","EA, SCCS",16,8510
+"Oceania","Polynesia","Tikopia","OT11","Other Subsistence Combinations","EA, PSF, SCCS",30,7681
+"Oceania","Polynesia","Tongans","OU09","Horticulturalists","EA",112,20545
+"Oceania","Polynesia","Viti Levu","OQ10","Not Assigned","",1,2
+"Oceania","Polynesia","Viti-i-Loma","OQ09","Not Assigned","",1,5
+"South America","Amazon and Orinoco","Achagua","SC05","Not Assigned","",1,2
+"South America","Amazon and Orinoco","Amahuaca","SE06","Other Subsistence Combinations","EA, SCCS",9,1220
+"South America","Amazon and Orinoco","Auake","SS05","Not Assigned","",1,7
+"South America","Amazon and Orinoco","Aueto","SP06","Not Assigned","",1,3
+"South America","Amazon and Orinoco","Bakairi","SP07","Other Subsistence Combinations","EA",9,3072
+"South America","Amazon and Orinoco","Barama River Carib","SR09","Primarily Hunter-gatherers","EA, SCCS",3,890
+"South America","Amazon and Orinoco","Barauna","SQ27","Not Assigned","",1,2
+"South America","Amazon and Orinoco","Bari","SS13","Not Assigned","",1,6
+"South America","Amazon and Orinoco","Canelos Quichua","SD18","Horticulturalists","",4,982
+"South America","Amazon and Orinoco","Cariban Indians","SR07","Not Assigned","",1,3
+"South America","Amazon and Orinoco","Guahibo","SC14","Not Assigned","",1,4
+"South America","Amazon and Orinoco","Jivaro","SD09","Horticulturalists","EA, SCCS",31,3858
+"South America","Amazon and Orinoco","Makiritare","SS20","Not Assigned","",2,19
+"South America","Amazon and Orinoco","Mato Grosso","SP01","Not Assigned","",1,70
+"South America","Amazon and Orinoco","Mundurucu","SQ13","Primarily Hunter-gatherers","EA, SCCS",17,2879
+"South America","Amazon and Orinoco","Nambicuara","SP17","Primarily Hunter-gatherers","EA, SCCS",13,1182
+"South America","Amazon and Orinoco","Ndyuka","SR14","Horticulturalists","",17,5219
+"South America","Amazon and Orinoco","Otuke","SF18","Not Assigned","",1,8
+"South America","Amazon and Orinoco","Panare","SS21","Not Assigned","",1,7
+"South America","Amazon and Orinoco","Pemon","SS16","Other Subsistence Combinations","EA",1,3
+"South America","Amazon and Orinoco","Puinave","SC18","Not Assigned","",1,2
+"South America","Amazon and Orinoco","Pumé","SS19","Other Subsistence Combinations","EA",17,1198
+"South America","Amazon and Orinoco","Saliva","SS15","Not Assigned","",1,7
+"South America","Amazon and Orinoco","Saramaka","SR15","Other Subsistence Combinations","EA, PSF, SCCS",7,5672
+"South America","Amazon and Orinoco","Shipibo","SE26","Horticulturalists","SRS",24,2774
+"South America","Amazon and Orinoco","Sirionó","SF21","Hunter-gatherers","EA, SCCS",7,1163
+"South America","Amazon and Orinoco","Ticuna","SQ20","Primarily Hunter-gatherers","EA",4,929
+"South America","Amazon and Orinoco","Trumai","SP23","Primarily Hunter-gatherers","EA, SCCS",3,463
+"South America","Amazon and Orinoco","Tukano","SQ19","Other Subsistence Combinations","EA, PSF, SCCS, SRS",18,7724
+"South America","Amazon and Orinoco","Venezuelan Indians","SS04","Not Assigned","",1,8
+"South America","Amazon and Orinoco","Warao","SS18","Hunter-gatherers","EA, SCCS",39,5290
+"South America","Amazon and Orinoco","Waura","SP18","Not Assigned","",1,28
+"South America","Amazon and Orinoco","Yabarana","SS22","Not Assigned","",1,6
+"South America","Amazon and Orinoco","Yanoama","SQ18","Horticulturalists","EA, PSF, SCCS",12,2442
+"South America","Amazon and Orinoco","Yaruma","SP25","Not Assigned","",1,91
+"South America","Central Andes","Aymara","SF05","Horticulturalists","EA, PSF, SCCS",17,5483
+"South America","Central Andes","Inka","SE13","Intensive Agriculturalists","EA, SCCS",25,8448
+"South America","Central Andes","Mapuche","SG04","Intensive Agriculturalists","EA, SCCS",10,3638
+"South America","Central Andes","Otavalo Quichua","SD16","Horticulturalists","",4,1368
+"South America","Central Andes","Quechua","SE24","Not Assigned","",1,5
+"South America","Central Andes","Quito Quichua","SD15","Agro-pastoralists","",4,1062
+"South America","Central Andes","Saraguro Quichua","SD17","Agro-pastoralists","",6,1782
+"South America","Central Andes","Uru-Chipaya","SF24","Other Subsistence Combinations","EA",11,1044
+"South America","Eastern South America","Bahia Brazilians","SO11","Other Subsistence Combinations","PSF",10,5860
+"South America","Eastern South America","Bororo","SP08","Hunter-gatherers","EA, PSF",11,2865
+"South America","Eastern South America","Botocudo","SN02","Hunter-gatherers","SCCS",6,211
+"South America","Eastern South America","Canela","SO08","Primarily Hunter-gatherers","EA, SCCS",4,4077
+"South America","Eastern South America","Guaraní","SM04","Other Subsistence Combinations","EA, PSF, SCCS",10,2898
+"South America","Eastern South America","Karajá","SP09","Primarily Hunter-gatherers","EA",10,1414
+"South America","Eastern South America","Suya","SP21","Not Assigned","",1,2
+"South America","Eastern South America","Tapirapé","SP22","Other Subsistence Combinations","EA",10,1543
+"South America","Eastern South America","Tupinamba","SO09","Primarily Hunter-gatherers","EA, SCCS",28,1663
+"South America","Eastern South America","Xavante","SP26","Primarily Hunter-gatherers","EA, SCCS",8,2520
+"South America","Eastern South America","Xokleng","SM03","Hunter-gatherers","EA, SCCS",7,853
+"South America","General South America","Bolivia","SF01","Not Assigned","",1,26
+"South America","General South America","Historical Bolivia","SF02","Not Assigned","",1,7
+"South America","General South America","Historical Ecuador","SD02","Not Assigned","",1,4
+"South America","Northwestern South America","Chachi","SD06","Other Subsistence Combinations","EA, SCCS",6,1800
+"South America","Northwestern South America","Chibcha","SC11","Not Assigned","",1,2
+"South America","Northwestern South America","Goajiro","SC13","Pastoralists","EA, SCCS",15,2839
+"South America","Northwestern South America","Kogi","SC07","Horticulturalists","EA, PSF",12,2265
+"South America","Northwestern South America","Páez","SC15","Intensive Agriculturalists","EA",1,1
+"South America","Southern South America","Abipón","SI04","Hunter-gatherers","EA, SCCS",3,317
+"South America","Southern South America","Ayoreo","SK16","Other Subsistence Combinations","",1,34
+"South America","Southern South America","Chiriguano","SF10","Other Subsistence Combinations","EA",17,3753
+"South America","Southern South America","Chorote","SK06","Hunter-gatherers","EA",3,457
+"South America","Southern South America","Enxet and Enlhet","SK15","Hunter-gatherers","EA, SCCS",8,2240
+"South America","Southern South America","Gran Chaco","SK04","Primarily Hunter-gatherers","",2,85
+"South America","Southern South America","Kawésqar","SH02","Not Assigned","",1,22
+"South America","Southern South America","Mataco","SI07","Primarily Hunter-gatherers","EA, PSF",9,3037
+"South America","Southern South America","Ona","SH04","Hunter-gatherers","EA, PSF",6,6009
+"South America","Southern South America","Tehuelche","SH05","Hunter-gatherers","EA, SCCS",9,1452
+"South America","Southern South America","Terena","SM05","Primarily Hunter-gatherers","",5,603
+"South America","Southern South America","Toba","SI12","Primarily Hunter-gatherers","EA",1,95
+"South America","Southern South America","Tonocote","SI13","Not Assigned","",1,46
+"South America","Southern South America","Vilela","SI14","Not Assigned","",1,17
+"South America","Southern South America","Yahgan","SH06","Hunter-gatherers","EA, SCCS",6,4284
+"World","Diaspora Cultures","Nuer Diaspora","WFJ2","Not Assigned","",6,148

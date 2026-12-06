@@ -1,0 +1,22 @@
+Package: ehraflink
+Title: Link 'eHRAF World Cultures' to 'Glottolog', 'D-PLACE' and Language Trees
+Version: 0.2.2
+Authors@R: person("Will", "Buckner", email = "ucsawbu@ucl.ac.uk", role = c("aut", "cre", "cph"),
+    comment = c(ORCID = "0000-0001-9786-2384"))
+Description: Links each 'eHRAF World Cultures' collection to a glottocode,
+    coordinates and 'D-PLACE' records (Kirby et al. (2016)
+    <doi:10.1371/journal.pone.0158391>), and builds a language tree for a
+    sample, grafting missing languages by their 'Glottolog' classification
+    (Hammarström et al. (2026) <https://glottolog.org>).
+License: CC BY-NC 4.0
+Copyright: Will Buckner for the code. The data derive from 'D-PLACE',
+    'Glottolog' and 'eHRAF World Cultures': see file COPYRIGHTS.
+URL: https://github.com/WilliamVBuckner/ehraflink
+BugReports: https://github.com/WilliamVBuckner/ehraflink/issues
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.1)
+Imports: ape
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.1
